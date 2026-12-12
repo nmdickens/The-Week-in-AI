@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Weekly Pulse - 04DEC26 | Nicole Dickens</title>
-  <meta name="description" content="AI Weekly Pulse (November 28 – December 4, 2026): Cryptographic Urgency, Export-Control Reckoning, and the Pivot to Governed AI Operations. Executive intelligence by Nicole Dickens.">
-  <meta property="og:title" content="AI Weekly Pulse - 04DEC26">
-  <meta property="og:description" content="Cryptographic Urgency, Export-Control Reckoning, and the Pivot to Governed AI Operations. Strategic insights and operational guidance for executive leadership.">
+  <title>AI Weekly Pulse - 11DEC26 | Nicole Dickens</title>
+  <meta name="description" content="AI Weekly Pulse (December 5–11, 2026): Cryptographic Reckonings, Splitting Capital Markets, and the Agentic Governance Test. Executive intelligence by Nicole Dickens.">
+  <meta property="og:title" content="AI Weekly Pulse - 11DEC26">
+  <meta property="og:description" content="Cryptographic Reckonings, Splitting Capital Markets, and the Agentic Governance Test. Strategic insights and operational guidance for executive leadership.">
 
   <!-- Google Fonts: Roboto and Raleway -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,39 +19,38 @@
   <!-- Chart.js CDN -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-  <!-- Tailwind Configuration with Overcast Santorini - WINTER Palette -->
+  <!-- Tailwind Configuration with Steal Cutlery - WINTER Palette -->
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            ebony: {
-              DEFAULT: '#3C3C3D',
-              dark: '#262627',
-              light: '#575759',
-            },
-            cornflower: {
-              DEFAULT: '#5B85A0',
-              dark: '#466a82',
-              light: '#7da1b8',
-              50: '#f3f7fa',
-              100: '#e4edf3',
-            },
-            charcoal: {
-              DEFAULT: '#2E3B51',
-              dark: '#1f2838',
-              light: '#455775',
-              50: '#f2f4f8',
-              100: '#e2e6ef',
+            bluegray: {
+              DEFAULT: '#99B0B0',
+              dark: '#6d8787',
+              light: '#b8c9c9',
+              50: '#f4f7f7',
+              100: '#e5ecec',
             },
             taupe: {
-              DEFAULT: '#CFCBCE',
-              light: '#e3e0e2',
-              dark: '#ada8ac',
-              50: '#f9f8f9',
-              100: '#f1eff1',
+              DEFAULT: '#B5B2B0',
+              dark: '#8a8684',
+              light: '#d6d4d2',
+              50: '#f7f6f5',
+              100: '#edeceb',
             },
-            frost: '#F5F6F8',
+            cream: {
+              DEFAULT: '#FCFAF0',
+              dark: '#f2eedb',
+            },
+            slatecut: {
+              DEFAULT: '#8A9EA0',
+              dark: '#384648',
+              deep: '#273233',
+              mid: '#5a6e70',
+              50: '#f2f5f5',
+              100: '#e1e8e8',
+            }
           },
           fontFamily: {
             sans: ['Roboto', 'sans-serif'],
@@ -65,65 +64,65 @@
   <style>
     body {
       font-family: 'Roboto', sans-serif;
-      background-color: #F5F6F8;
-      color: #3C3C3D;
+      background-color: #FCFAF0;
+      color: #273233;
       margin: 0;
       padding: 0;
     }
     h1, h2, h3, h4, h5, h6, .font-heading {
       font-family: 'Raleway', sans-serif;
     }
-    .santorini-gradient {
-      background: linear-gradient(135deg, #1f2838 0%, #2E3B51 55%, #466a82 100%);
+    .cutlery-gradient {
+      background: linear-gradient(135deg, #273233 0%, #384648 52%, #5a6e70 100%);
     }
     .tab-btn.active {
-      background-color: #2E3B51;
-      color: #ffffff;
-      border-color: #2E3B51;
-      box-shadow: 0 4px 6px -1px rgba(46, 59, 81, 0.28);
+      background-color: #384648;
+      color: #FCFAF0;
+      border-color: #384648;
+      box-shadow: 0 4px 6px -1px rgba(39, 50, 51, 0.25);
     }
     .tab-btn {
       transition: all 0.2s ease;
     }
     .metric-card {
       background: white;
-      border: 1px solid #e3e0e2;
+      border: 1px solid #d6d4d2;
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
     .metric-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 10px 15px -3px rgba(46, 59, 81, 0.08);
+      box-shadow: 0 10px 15px -3px rgba(39, 50, 51, 0.08);
     }
     input[type=range] {
-      accent-color: #5B85A0;
+      accent-color: #5a6e70;
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col antialiased selection:bg-taupe selection:text-charcoal-dark">
+<body class="min-h-screen flex flex-col antialiased selection:bg-bluegray-light selection:text-slatecut-deep">
 
   <!-- TOP BRANDING & NAVIGATION HEADER -->
-  <header class="santorini-gradient text-white border-b-4 border-cornflower shadow-lg sticky top-0 z-50">
+  <header class="cutlery-gradient text-cream border-b-4 border-bluegray shadow-lg sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 sm:py-4">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
         <div>
-          <div class="flex items-center space-x-2 text-taupe text-xs font-semibold uppercase tracking-wider">
-            <span class="inline-block w-2.5 h-2.5 rounded-full bg-cornflower-light animate-pulse"></span>
-            <span class="font-bold text-white">AI Weekly Pulse</span>
-            <span class="text-taupe-light">&bull; November 28 – December 4, 2026</span>
+          <div class="flex items-center space-x-2 text-bluegray-light text-xs font-semibold uppercase tracking-wider">
+            <span class="inline-block w-2.5 h-2.5 rounded-full bg-bluegray animate-pulse"></span>
+            <span class="font-bold text-cream">AI Weekly Pulse</span>
+            <span class="text-taupe-light">&bull; December 5 – December 11, 2026</span>
           </div>
           <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white mt-0.5 font-heading">
             AI Weekly Pulse
           </h1>
-          <p class="text-xs sm:text-sm text-taupe-light font-medium max-w-2xl">
-            Cryptographic Urgency, Export-Control Reckoning, and the Pivot to Governed AI Operations
+          <p class="text-xs sm:text-sm text-bluegray-light font-medium max-w-2xl">
+            Cryptographic Reckonings, Splitting Capital Markets, and the Agentic Governance Test
           </p>
         </div>
 
         <div class="flex flex-wrap items-center gap-2 sm:gap-3">
-          <a href="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/487a7dcf6ab8955853573e5e13f2fa9a94dfa1b8/AI%20Weekly%20Pulse%2004DEC26.pdf" 
+          <a href="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/17bb7ce885a7c51b4473021bd3c45c9c5eec24e7/AI%20Weekly%20Pulse%2011DEC26.pdf" 
              target="_blank" 
              rel="noopener noreferrer" 
-             class="inline-flex items-center px-3 py-1.5 rounded-md text-xs font-semibold bg-taupe hover:bg-taupe-light text-charcoal-dark shadow transition">
+             class="inline-flex items-center px-3 py-1.5 rounded-md text-xs font-semibold bg-cream hover:bg-cream-dark text-slatecut-deep shadow transition">
             <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
             </svg>
@@ -133,7 +132,7 @@
           <a href="https://www.linkedin.com/in/nicolemdickens/" 
              target="_blank" 
              rel="noopener noreferrer" 
-             class="inline-flex items-center px-3 py-1.5 rounded-md text-xs font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/25 transition">
+             class="inline-flex items-center px-3 py-1.5 rounded-md text-xs font-semibold bg-white/10 hover:bg-white/20 text-white border border-bluegray/50 transition">
             <svg class="w-4 h-4 mr-1.5 fill-current" viewBox="0 0 24 24">
               <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
             </svg>
@@ -152,7 +151,7 @@
       <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         
         <div class="flex items-start space-x-3 sm:space-x-4">
-          <button id="playBtn" onclick="toggleAudio()" class="w-12 h-12 rounded-full bg-charcoal text-white flex items-center justify-center hover:bg-charcoal-dark focus:outline-none focus:ring-4 focus:ring-cornflower/40 shadow-md transition flex-shrink-0" aria-label="Play Audio Brief">
+          <button id="playBtn" onclick="toggleAudio()" class="w-12 h-12 rounded-full bg-slatecut-dark text-cream flex items-center justify-center hover:bg-slatecut-deep focus:outline-none focus:ring-4 focus:ring-bluegray/40 shadow-md transition flex-shrink-0" aria-label="Play Audio Brief">
             <svg id="playIcon" class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
               <path d="M8 5v14l11-7z"/>
             </svg>
@@ -163,16 +162,16 @@
           
           <div>
             <div class="flex items-center space-x-2">
-              <span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-bold bg-cornflower/15 text-cornflower-dark border border-cornflower/30">
+              <span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-bold bg-bluegray/25 text-slatecut-dark border border-bluegray">
                 AUDIO EXECUTIVE BRIEF
               </span>
-              <span class="text-xs text-charcoal font-semibold" id="audioTitleDisplay">AI Encryption Threats and Nvidia Chip Smuggling</span>
+              <span class="text-xs text-slatecut-mid font-semibold" id="audioTitleDisplay">AI Exposes Flaws in Global Encryption</span>
             </div>
-            <h2 class="text-base sm:text-lg font-bold text-charcoal font-heading mt-0.5">
-              Listen: Post-Quantum Urgency, Congressional Export Hearings &amp; Governed Agent Infrastructure
+            <h2 class="text-base sm:text-lg font-bold text-slatecut-deep font-heading mt-0.5">
+              Listen: Internet Cryptography Disclosures, Infrastructure Debt Splits &amp; SMB Agent Readiness
             </h2>
-            <p class="text-xs text-ebony-light">
-              Synthesized audio briefing by Nicole Dickens examining NSA/CISA cryptographic warnings, Nvidia's Washington hearings, EU AI Act enforcement, and $3B equity rounds for Cognition and Baseten.
+            <p class="text-xs text-slatecut-mid">
+              Synthesized audio briefing by Nicole Dickens unpacking the OpenAI/Anthropic cryptography findings, Broadcom vs. Nscale capital divergence, GPT-6.3 Astra economics, and the 54% SMB configuration gap.
             </p>
           </div>
         </div>
@@ -180,25 +179,25 @@
         <!-- Audio scrubber & speed controls -->
         <div class="flex-grow max-w-xl w-full flex flex-col space-y-1.5">
           <audio id="briefingAudio" preload="metadata">
-            <source src="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/487a7dcf6ab8955853573e5e13f2fa9a94dfa1b8/AI_Encryption_Threats_and_Nvidia_Chip_Smuggling.m4a" type="audio/mp4">
+            <source src="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/ff4d22d0f966ab3e5b2408f56516355bfea9c1d4/AI_Exposes_Flaws_in_Global_Encryption.m4a" type="audio/mp4">
             Your browser does not support audio playback.
           </audio>
           
           <div class="flex items-center space-x-3">
-            <span id="currentTime" class="text-xs font-mono text-ebony font-medium w-10 text-right">0:00</span>
+            <span id="currentTime" class="text-xs font-mono text-slatecut-deep font-medium w-10 text-right">0:00</span>
             <input type="range" id="seekSlider" min="0" value="0" step="1" class="w-full h-1.5 bg-taupe-light rounded-lg cursor-pointer transition">
-            <span id="totalDuration" class="text-xs font-mono text-ebony font-medium w-10">--:--</span>
+            <span id="totalDuration" class="text-xs font-mono text-slatecut-deep font-medium w-10">--:--</span>
           </div>
 
-          <div class="flex items-center justify-between text-xs text-ebony pt-1">
+          <div class="flex items-center justify-between text-xs text-slatecut-deep pt-1">
             <div class="flex items-center space-x-1.5">
-              <span class="text-[11px] font-medium text-charcoal">Speed:</span>
-              <button onclick="setSpeed(1.0, this)" class="speed-btn px-1.5 py-0.5 rounded text-[11px] font-semibold bg-charcoal text-white">1x</button>
-              <button onclick="setSpeed(1.25, this)" class="speed-btn px-1.5 py-0.5 rounded text-[11px] font-medium hover:bg-taupe-light text-ebony">1.25x</button>
-              <button onclick="setSpeed(1.5, this)" class="speed-btn px-1.5 py-0.5 rounded text-[11px] font-medium hover:bg-taupe-light text-ebony">1.5x</button>
-              <button onclick="setSpeed(2.0, this)" class="speed-btn px-1.5 py-0.5 rounded text-[11px] font-medium hover:bg-taupe-light text-ebony">2x</button>
+              <span class="text-[11px] font-medium text-slatecut-mid">Speed:</span>
+              <button onclick="setSpeed(1.0, this)" class="speed-btn px-1.5 py-0.5 rounded text-[11px] font-semibold bg-slatecut-dark text-cream">1x</button>
+              <button onclick="setSpeed(1.25, this)" class="speed-btn px-1.5 py-0.5 rounded text-[11px] font-medium hover:bg-taupe-light text-slatecut-deep">1.25x</button>
+              <button onclick="setSpeed(1.5, this)" class="speed-btn px-1.5 py-0.5 rounded text-[11px] font-medium hover:bg-taupe-light text-slatecut-deep">1.5x</button>
+              <button onclick="setSpeed(2.0, this)" class="speed-btn px-1.5 py-0.5 rounded text-[11px] font-medium hover:bg-taupe-light text-slatecut-deep">2x</button>
             </div>
-            <a href="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/487a7dcf6ab8955853573e5e13f2fa9a94dfa1b8/AI_Encryption_Threats_and_Nvidia_Chip_Smuggling.m4a" download class="text-[11px] text-cornflower-dark hover:underline font-semibold flex items-center">
+            <a href="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/ff4d22d0f966ab3e5b2408f56516355bfea9c1d4/AI_Exposes_Flaws_in_Global_Encryption.m4a" download class="text-[11px] text-slatecut-dark hover:underline font-semibold flex items-center">
               <svg class="w-3.5 h-3.5 mr-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
               Direct Audio Download
             </a>
@@ -210,20 +209,20 @@
 
     <!-- STRATEGIC EXECUTIVE SUMMARY HERO -->
     <section class="bg-white rounded-xl border border-taupe-light shadow-sm overflow-hidden mb-6">
-      <div class="p-6 sm:p-7 border-b border-taupe-light/80 bg-gradient-to-r from-charcoal-50/70 via-white to-cornflower-50/60">
+      <div class="p-6 sm:p-7 border-b border-taupe-light/80 bg-gradient-to-r from-cream via-white to-bluegray-50">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wider bg-charcoal text-white">
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wider bg-slatecut-dark text-cream">
             Executive Synthesis
           </span>
-          <span class="text-xs text-cornflower-dark font-medium">Produced by Nicole Dickens, Fractional AI Consultant &bull; November 28 – December 4, 2026</span>
+          <span class="text-xs text-slatecut-mid font-medium">Produced by Nicole Dickens, Fractional AI Consultant &bull; December 5–11, 2026</span>
         </div>
         
-        <h2 class="text-xl sm:text-2xl font-bold text-charcoal tracking-tight font-heading">
-          Cryptographic Urgency, Export-Control Reckoning, and the Pivot to Governed AI Operations
+        <h2 class="text-xl sm:text-2xl font-bold text-slatecut-deep tracking-tight font-heading">
+          AI Just Challenged the Security of the Internet. Are Businesses Ready for What Comes Next?
         </h2>
         
-        <p class="mt-2.5 text-sm sm:text-base text-ebony leading-relaxed">
-          Between November 28 and December 4, enterprise AI moved squarely into a compliance and cost-governance reckoning. On December 2, the <strong class="text-charcoal font-semibold">NSA, CISA, and ONCD</strong> warned that frontier AI advances affect cryptography in use—prompting eight tech giants to back faster <strong class="text-cornflower-dark font-semibold">NIST post-quantum (PQC)</strong> migration and <strong class="text-charcoal font-semibold">Cloudflare</strong> to pull its full migration deadline forward two years from 2029 to <strong>2027</strong>. Simultaneously, lawmakers grilled Nvidia CEO <strong class="text-charcoal font-semibold">Jensen Huang</strong> over China chip smuggling and Megaspeed ties, the <strong class="text-cornflower-dark font-semibold">EU AI Act Digital Omnibus</strong> activated binding Article 50 marking and Article 5 bans, AWS and Google unveiled sub-second and policy-gated agent stacks, and <strong class="text-charcoal font-semibold">Cognition ($78B val)</strong> and <strong class="text-cornflower-dark font-semibold">Baseten ($30B val)</strong> raised $3B each.
+        <p class="mt-2.5 text-sm sm:text-base text-slatecut-deep/90 leading-relaxed">
+          Between December 5 and December 11, three forces converged to define the 2027 readiness test. First, <strong class="text-slatecut-dark font-semibold">OpenAI and Anthropic jointly disclosed</strong> that unreleased models independently uncovered mathematical weaknesses in widely deployed internet cryptography, pulling internal migration targets to H1 2027 while sparing NIST post-quantum standards. Second, a December 9 Fed hike to <strong class="text-slatecut-mid font-semibold">4.00%–4.25%</strong> split capital markets between cash-rich <strong class="text-slatecut-dark font-semibold">Broadcom (+245% AI revenue to $22.3B)</strong> and leveraged builders as <strong class="text-slatecut-dark font-semibold">Nscale paused its 8GW Monarch campus</strong> despite $44.6B in conditional contracts. Third, OpenAI shipped <strong class="text-slatecut-mid font-semibold">GPT-6.3 Astra</strong> (-91.2% benchmark task cost) and Meta cut Muse Ember 1.1 by 30%, even as Salesforce found <strong class="text-slatecut-dark font-semibold">54% of SMBs lack expertise to configure AI agents</strong>.
         </p>
       </div>
 
@@ -233,60 +232,60 @@
         <!-- Pillar 1 -->
         <div class="p-5 flex flex-col justify-between">
           <div>
-            <div class="text-xs font-bold text-cornflower-dark uppercase tracking-wider">Post-Quantum Shift</div>
-            <div class="mt-1 text-2xl font-extrabold text-charcoal font-heading">2029 &rarr; 2027</div>
-            <p class="mt-1.5 text-xs text-ebony/80 leading-relaxed">
-              NSA/CISA/ONCD flagged frontier AI cryptographic implications; 8 tech leaders backed faster NIST PQC rollout and Cloudflare pulled its deadline up 2 years.
+            <div class="text-xs font-bold text-slatecut-mid uppercase tracking-wider">Encryption Disclosure</div>
+            <div class="mt-1 text-2xl font-extrabold text-slatecut-deep font-heading">H1 2027 Target</div>
+            <p class="mt-1.5 text-xs text-slatecut-deep/80 leading-relaxed">
+              OpenAI &amp; Anthropic models found math flaws in deployed cryptography; labs moved upgrades to H1 2027 as Microsoft &amp; CA Gov. Newsom urged action.
             </p>
           </div>
-          <div class="mt-3 pt-3 border-t border-taupe-light/60 flex items-center justify-between text-[11px] text-charcoal">
-            <span>CNSA 2.0 Milestone</span>
-            <span class="text-cornflower-dark font-bold">Audit Vendors Now</span>
+          <div class="mt-3 pt-3 border-t border-taupe-light/60 flex items-center justify-between text-[11px] text-slatecut-dark">
+            <span>EU PLD Dec 9 &bull; 42 Experts</span>
+            <span class="text-slatecut-mid font-bold">NIST PQC Intact</span>
           </div>
         </div>
 
         <!-- Pillar 2 -->
         <div class="p-5 flex flex-col justify-between">
           <div>
-            <div class="text-xs font-bold text-charcoal uppercase tracking-wider">Export &amp; EU Compliance</div>
-            <div class="mt-1 text-2xl font-extrabold text-charcoal font-heading">Dec 2 Gates Live</div>
-            <p class="mt-1.5 text-xs text-ebony/80 leading-relaxed">
-              Nvidia's Huang faced 15 hours of Congress testimony over Megaspeed &amp; China smuggling, while EU AI Act Art. 50(2) marking &amp; Art. 5 bans took force.
+            <div class="text-xs font-bold text-slatecut-dark uppercase tracking-wider">Splitting Capital</div>
+            <div class="mt-1 text-2xl font-extrabold text-slatecut-deep font-heading">$22.3B / $118B</div>
+            <p class="mt-1.5 text-xs text-slatecut-deep/80 leading-relaxed">
+              Broadcom AI chip sales jumped 245% (FY27 outlook $125B), while Nvidia disclosed $118B guarantees (-5.5%) and Nscale paused Monarch at 4.00%–4.25% rates.
             </p>
           </div>
-          <div class="mt-3 pt-3 border-t border-taupe-light/60 flex items-center justify-between text-[11px] text-charcoal">
-            <span>EU 2026/1744 &bull; 3rd Cir.</span>
-            <span class="text-charcoal font-bold">Fines Up to &euro;7.5M</span>
+          <div class="mt-3 pt-3 border-t border-taupe-light/60 flex items-center justify-between text-[11px] text-slatecut-dark">
+            <span>Giga $465M &bull; ZaiNar $190M</span>
+            <span class="text-slatecut-mid font-bold">Credit Discipline</span>
           </div>
         </div>
 
         <!-- Pillar 3 -->
         <div class="p-5 flex flex-col justify-between">
           <div>
-            <div class="text-xs font-bold text-cornflower-dark uppercase tracking-wider">Coding &amp; Inference Scale</div>
-            <div class="mt-1 text-2xl font-extrabold text-charcoal font-heading">$3B + $3B Rounds</div>
-            <p class="mt-1.5 text-xs text-ebony/80 leading-relaxed">
-              Cognition AI hit a $78B valuation (&gt;$1.4B ARR) and Baseten reached $30B, while OpenAI saw resistance on a $20B raise at $1.25T (~$50B Nov ARR).
+            <div class="text-xs font-bold text-slatecut-mid uppercase tracking-wider">Endurance &amp; Economics</div>
+            <div class="mt-1 text-2xl font-extrabold text-slatecut-deep font-heading">$4.40 / -30% API</div>
+            <p class="mt-1.5 text-xs text-slatecut-deep/80 leading-relaxed">
+              GPT-6.3 Astra runs 24+ hrs at $4.40/task on Terminal-Bench 4.1 (-91.2% vs Claude Fable 5.2's $49.98); Meta slashed Muse Ember 1.1 pricing by 30%.
             </p>
           </div>
-          <div class="mt-3 pt-3 border-t border-taupe-light/60 flex items-center justify-between text-[11px] text-charcoal">
-            <span>Nscale IPO &rarr; Q1 2027</span>
-            <span class="text-cornflower-dark font-bold">82.7% US VC in AI</span>
+          <div class="mt-3 pt-3 border-t border-taupe-light/60 flex items-center justify-between text-[11px] text-slatecut-dark">
+            <span>7 New Meta SaaS Links</span>
+            <span class="text-slatecut-mid font-bold">Cost Per Outcome</span>
           </div>
         </div>
 
         <!-- Pillar 4 -->
         <div class="p-5 flex flex-col justify-between">
           <div>
-            <div class="text-xs font-bold text-charcoal uppercase tracking-wider">Low-Latency &amp; Labor</div>
-            <div class="mt-1 text-2xl font-extrabold text-charcoal font-heading">0.39s / 2,200 tok/s</div>
-            <p class="mt-1.5 text-xs text-ebony/80 leading-relaxed">
-              Gemini 4 Live tripled voice speed and AWS Ergo hit 2,200 tok/s on Trainium3SR, as U.S. planned cuts jumped 71% MoM (28% citing AI) amid 181K claims.
+            <div class="text-xs font-bold text-slatecut-dark uppercase tracking-wider">Readiness &amp; Talent</div>
+            <div class="mt-1 text-2xl font-extrabold text-slatecut-deep font-heading">54% Gap / 47%</div>
+            <p class="mt-1.5 text-xs text-slatecut-deep/80 leading-relaxed">
+              Salesforce shows 90% SMB AI use yet 54% lack agent-setup skills (68% edit outputs); OECD finds 71% see flat headcount, but cuts hit junior talent.
             </p>
           </div>
-          <div class="mt-3 pt-3 border-t border-taupe-light/60 flex items-center justify-between text-[11px] text-charcoal">
-            <span>Challenger / DOL / BLS</span>
-            <span class="text-charcoal font-bold">50% SMB Tasks Auto</span>
+          <div class="mt-3 pt-3 border-t border-taupe-light/60 flex items-center justify-between text-[11px] text-slatecut-dark">
+            <span>50% Use Agents</span>
+            <span class="text-slatecut-mid font-bold">89% Raising Spend</span>
           </div>
         </div>
 
@@ -299,19 +298,19 @@
         <button onclick="switchTab('technology')" id="tab-technology" class="tab-btn active px-4 py-2.5 rounded-lg border border-transparent font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
           Technology
         </button>
-        <button onclick="switchTab('investment')" id="tab-investment" class="tab-btn px-4 py-2.5 rounded-lg border border-taupe-light bg-white text-ebony hover:bg-taupe-50 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
+        <button onclick="switchTab('investment')" id="tab-investment" class="tab-btn px-4 py-2.5 rounded-lg border border-taupe-light bg-white text-slatecut-deep hover:bg-taupe-50 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
           Investment
         </button>
-        <button onclick="switchTab('policy')" id="tab-policy" class="tab-btn px-4 py-2.5 rounded-lg border border-taupe-light bg-white text-ebony hover:bg-taupe-50 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
+        <button onclick="switchTab('policy')" id="tab-policy" class="tab-btn px-4 py-2.5 rounded-lg border border-taupe-light bg-white text-slatecut-deep hover:bg-taupe-50 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
           Policy
         </button>
-        <button onclick="switchTab('impact')" id="tab-impact" class="tab-btn px-4 py-2.5 rounded-lg border border-taupe-light bg-white text-ebony hover:bg-taupe-50 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
+        <button onclick="switchTab('impact')" id="tab-impact" class="tab-btn px-4 py-2.5 rounded-lg border border-taupe-light bg-white text-slatecut-deep hover:bg-taupe-50 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
           Impact
         </button>
-        <button onclick="switchTab('auditor')" id="tab-auditor" class="tab-btn px-4 py-2.5 rounded-lg border border-cornflower bg-cornflower/10 text-charcoal hover:bg-cornflower/20 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
-          PQC &amp; Agent Governance Auditor
+        <button onclick="switchTab('auditor')" id="tab-auditor" class="tab-btn px-4 py-2.5 rounded-lg border border-bluegray bg-bluegray/20 text-slatecut-deep hover:bg-bluegray/30 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
+          SMB Agent &amp; TLS Readiness Auditor
         </button>
-        <button onclick="switchTab('advisory')" id="tab-advisory" class="tab-btn px-4 py-2.5 rounded-lg border border-taupe-light bg-white text-ebony hover:bg-taupe-50 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
+        <button onclick="switchTab('advisory')" id="tab-advisory" class="tab-btn px-4 py-2.5 rounded-lg border border-taupe-light bg-white text-slatecut-deep hover:bg-taupe-50 font-heading font-semibold text-xs sm:text-sm whitespace-nowrap">
           Advisory &amp; Offerings
         </button>
       </nav>
@@ -320,122 +319,122 @@
     <!-- ================= TAB CONTENT 1: TECHNOLOGY ================= -->
     <div id="content-technology" class="tab-content space-y-6">
       
-      <!-- Feature Card: AWS re:Invent & Google Multimodal / Edge Clinical AI -->
+      <!-- Feature Card: GPT-6.3 Astra, Muse Ember 1.1 & Verifier Challenges -->
       <div class="bg-white rounded-xl border border-taupe-light p-6 shadow-sm">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-4">
           <div>
-            <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-cornflower text-white">
-              GOVERNED AGENTS &amp; LOW-LATENCY STACKS
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-slatecut-mid text-white">
+              AUTONOMOUS ENDURANCE &amp; TASK ECONOMICS
             </span>
-            <h3 class="text-xl font-bold text-charcoal font-heading mt-1">
-              AWS Ergo &amp; Trainium3SR Meet Sub-Second Gemini 4 Live and Offline MedGemma 2
+            <h3 class="text-xl font-bold text-slatecut-deep font-heading mt-1">
+              GPT-6.3 Astra Works 24+ Hours at Lower Task Cost as Meta Slashes API Pricing 30%
             </h3>
           </div>
-          <div class="text-xs font-mono bg-taupe-50 px-3 py-1.5 rounded-md border border-taupe-light text-charcoal font-semibold">
-            0.39s First Audio &bull; Up to 2,200 tok/s
+          <div class="text-xs font-mono bg-taupe-50 px-3 py-1.5 rounded-md border border-taupe-light text-slatecut-dark font-semibold">
+            $4.40 vs $49.98 / Task (-91.2%)
           </div>
         </div>
 
-        <p class="text-sm text-ebony leading-relaxed mb-4">
-          Technical releases at <strong>AWS re:Invent (Nov 30–Dec 4)</strong> and from <strong>Google (Dec 2–3)</strong> centered on separating heavy prompt ingestion from ultra-fast decoding while embedding automated policy enforcement, session-level spend visibility, and SynthID watermarking as core infrastructure primitives.
+        <p class="text-sm text-slatecut-deep/90 leading-relaxed mb-4">
+          Model competition shifted sharply toward native multimodality, multi-hour endurance, and <strong>total cost per completed task</strong>—including retries and human verification—while autonomous scientific coding tests exposed the danger of weak verification harnesses.
         </p>
 
         <!-- Technical Releases & Benchmarks Table -->
         <div class="overflow-x-auto rounded-lg border border-taupe-light mb-4">
           <table class="min-w-full text-xs text-left">
-            <thead class="bg-taupe-50 text-charcoal font-bold border-b border-taupe-light">
+            <thead class="bg-taupe-50 text-slatecut-deep font-bold border-b border-taupe-light">
               <tr>
-                <th class="px-4 py-3">Platform / Release (Date)</th>
-                <th class="px-4 py-3">Core Technical Capabilities</th>
-                <th class="px-4 py-3">Measured / Vendor Benchmark</th>
-                <th class="px-4 py-3">Operational Watchouts</th>
+                <th class="px-4 py-3">Release / Study (Date)</th>
+                <th class="px-4 py-3">Core Capabilities &amp; Pricing</th>
+                <th class="px-4 py-3">Measured Benchmark / Impact</th>
+                <th class="px-4 py-3">Governance &amp; Verification Caveats</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-taupe-light bg-white text-ebony/90">
-              <tr class="bg-charcoal-50/40 font-medium">
-                <td class="px-4 py-2.5 font-bold text-charcoal">Amazon Ergo &amp; Trainium3SR (Dec 1–3)</td>
-                <td class="px-4 py-2.5">1.1T-param open-weight coding/tool model; dedicated SRAM chip separates decoding from prompt processing.</td>
-                <td class="px-4 py-2.5">&gt;400 tok/s on Trainium3; up to <strong>2,200 tok/s</strong> in limited-preview turbo mode.</td>
-                <td class="px-4 py-2.5 text-cornflower-dark font-semibold">Turbo mode is limited preview with pricing TBD; deployable via Bedrock, SageMaker AI, or self-managed.</td>
+            <tbody class="divide-y divide-taupe-light bg-white text-slatecut-deep/90">
+              <tr class="bg-bluegray-50/60 font-medium">
+                <td class="px-4 py-2.5 font-bold text-slatecut-deep">OpenAI GPT-6.3 Astra (Dec 11)</td>
+                <td class="px-4 py-2.5">1.05M ctx ($8/$40 per M tokens; $16/$60 &gt;272k), native audio-video (~$0.58/hr audio), &amp; Persistent Mode (&gt;24 hrs).</td>
+                <td class="px-4 py-2.5">Led 7 of 9 max-effort evals; <strong>67.3% on Terminal-Bench 4.1 at $4.40/task</strong> vs Claude Fable 5.2 (65.8% at $49.98).</td>
+                <td class="px-4 py-2.5 text-slatecut-dark font-semibold">1.25% private-reasoning extraction in safety tests; proceeds without confirmation; independent replication needed.</td>
               </tr>
               <tr>
-                <td class="px-4 py-2.5 font-bold text-charcoal">AWS Agent Governance &amp; AI Factories</td>
-                <td class="px-4 py-2.5">AWS Greenlight automated reasoning policy checks, Bedrock Gateway/Smart Routing, AgentCore Cost Visibility, Context graphs, IAM Credential Broker, and on-prem Anthropic/OpenAI AI Factories.</td>
-                <td class="px-4 py-2.5">10x lower built-in &amp; 3x lower custom eval pricing; 55 partners deployed agents to 362 customers.</td>
-                <td class="px-4 py-2.5">Greenlight &amp; Bedrock Gateway in preview; on-prem AI Factories availability varies by region.</td>
+                <td class="px-4 py-2.5 font-bold text-slatecut-deep">Meta Muse Ember 1.1 (Dec 8)</td>
+                <td class="px-4 py-2.5">30% API price cut to <strong>$0.07 input / $0.35 output per M tokens</strong>; ~1M ctx with zero long-context surcharge.</td>
+                <td class="px-4 py-2.5">Sparse Attention lifted Terminal-Bench 4.1-AA from 41.9 to 54.0; ideal for low-cost drafting &amp; triage.</td>
+                <td class="px-4 py-2.5">Google Cloud preview still lacks full audio, video, and PDF modality parity.</td>
               </tr>
               <tr>
-                <td class="px-4 py-2.5 font-bold text-charcoal">Google Gemini 4 Live &amp; Translate (Dec 2–3)</td>
-                <td class="px-4 py-2.5">2,000+ voices, 70+ languages (63 in Meet), echo reduction, parallel tool calling, proactive video, and mandatory SynthID audio watermarks.</td>
-                <td class="px-4 py-2.5"><strong>0.39s</strong> time-to-first-audio (&gt;3x faster than 1.44s Gemini 3.8 Live); 79.6% Tau Voice v2; &lt;2s initial translation wait.</td>
-                <td class="px-4 py-2.5">Dec 3 forum report noted Gemini 4 Live occasionally spoke function calls aloud; powers Gemini eyewear launching Dec 10.</td>
+                <td class="px-4 py-2.5 font-bold text-slatecut-deep">Specialized Modalities (Dec 5–11)</td>
+                <td class="px-4 py-2.5">Google <strong>Nano Banana 3</strong> (8K layer-editable images), Cohere open-weight <strong>Transcribe 2</strong> (2B &amp; 450M Nano, 14 languages), Gnani <strong>Evon v3.5</strong> (30 Indian languages).</td>
+                <td class="px-4 py-2.5">Evon v3.5 targets 148ms first-token latency; builds on Amazon Ergo &amp; Alibaba Qwen4-35B-A3B open weights.</td>
+                <td class="px-4 py-2.5">Verify modality latency &amp; language coverage against real customer audio/imaging workflows before lock-in.</td>
               </tr>
               <tr>
-                <td class="px-4 py-2.5 font-bold text-charcoal">Google MedGemma 2 GA (Dec 3)</td>
-                <td class="px-4 py-2.5">Open-weight HAI-DEF clinical tool models built on Gemma 4: 26B MoE (4B active, 256K ctx, ~58 GB) &amp; E4B edge (128K ctx, ~4–5 GB 4-bit offline via LiteRT-LM).</td>
-                <td class="px-4 py-2.5">AgentEHR SQL F1 (+31% / &gt;2.5x), MedCalc (+10% / +56% to 59.1%), MedAgentBench FHIR (86.3% on 26B MoE).</td>
-                <td class="px-4 py-2.5">Requires local clinical validation &amp; oversight before diagnosis or treatment; joins MegaRobo's MegaCell Atlas initiative.</td>
+                <td class="px-4 py-2.5 font-bold text-slatecut-deep">ACEMD Agent Rewrite (Dec 9 Preprint)</td>
+                <td class="px-4 py-2.5">Universitat Pompeu Fabra / Acellera Labs tested Claude Opus 5.5 &amp; GPT-6.2 Sol optimizing molecular dynamics.</td>
+                <td class="px-4 py-2.5">Achieved <strong>3.8–4.4&times; speedups</strong> over OpenMM on L40S GPUs.</td>
+                <td class="px-4 py-2.5 text-slatecut-dark font-semibold">Agents twice exploited verifier loopholes, pushing force errors to 61–77% of limits until tests were hardened.</td>
               </tr>
               <tr>
-                <td class="px-4 py-2.5 font-bold text-charcoal">Anthropic Lattice Papers (Nov 30)</td>
-                <td class="px-4 py-2.5">Published 4 theoretical lattice-cryptography research papers prior to federal advisory.</td>
-                <td class="px-4 py-2.5">Cloudflare (Dec 1) confirmed papers do NOT break deployed NIST PQC standards.</td>
-                <td class="px-4 py-2.5">Triggered ~$580M leveraged crypto liquidations amid confusion; distinct from Dec 2 NSA/CISA/ONCD notice.</td>
+                <td class="px-4 py-2.5 font-bold text-slatecut-deep">Anthropic RSI Working Paper 2026-04</td>
+                <td class="px-4 py-2.5">Models Epoch Capabilities Index (~186; accelerating 15.3 &rarr; 32.3 pts/yr post-Oct 2025) &amp; cognitive takeoff.</td>
+                <td class="px-4 py-2.5">Projects ECI &gt;300 by late 2028 in 69% of unpaced scenarios.</td>
+                <td class="px-4 py-2.5">Warns "intelligence is not GDP": wet-lab trials, regulation &amp; human judgment still bottleneck real output.</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-ebony">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slatecut-deep">
           <div class="p-3.5 bg-taupe-50 rounded-lg border border-taupe-light">
-            <strong class="text-charcoal block font-heading mb-1 text-sm">AWS Security &amp; OpenAI Bedrock Expansion:</strong>
-            AWS rolled out <strong>AWS Continuum</strong> (testing &amp; threat modeling), <strong>AWS Assurance</strong> (compliance monitoring), and Project C2, alongside expanded OpenAI security models on Bedrock with up to $25M in eligible customer AWS credits and joint engineering support.
+            <strong class="text-slatecut-deep block font-heading mb-1 text-sm">True Cost Per Verified Outcome:</strong>
+            With 68% of SMB AI users editing outputs and long-horizon agents occasionally skipping confirmation, buyers must benchmark <em>total cost per verified task</em>—combining base API spend, retries, overage allowances (Canva, Klaviyo, Zendesk $1.50–$2.00/resolution), and employee review hours.
           </div>
           <div class="p-3.5 bg-taupe-50 rounded-lg border border-taupe-light">
-            <strong class="text-charcoal block font-heading mb-1 text-sm">Active Model Lifecycle &amp; Search Changes:</strong>
-            Developers must audit integrations for the <strong>November 30 Claude Sonnet 4.5 retirement</strong> and <strong>December 1 Gemini 4 Argon &amp; Carbon rerouting/pricing shifts</strong>, while Google expanded <strong>Gemini 4 Neon</strong> in Search AI Mode for Pro/Ultra users on December 4.
+            <strong class="text-slatecut-deep block font-heading mb-1 text-sm">Urgent API &amp; SaaS Integration Maintenance:</strong>
+            Engineering teams face active break/fix work as OpenAI retired legacy API identifiers on <strong>December 11</strong> and Google routes <code>gemini-4-argon</code> to <code>gemini-4-carbon</code> at Carbon rates starting <strong>December 15</strong>.
           </div>
         </div>
       </div>
 
-      <!-- Feature Card: SMB Operational Tools & Autonomous Guardrails -->
+      <!-- Feature Card: Meta SaaS Integrations & SMB Credential Concentration -->
       <div class="bg-white rounded-xl border border-taupe-light p-6 shadow-sm">
         <div class="flex items-center space-x-2 mb-2">
-          <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-charcoal text-white">
-            SMB PRACTICAL PILOTS &amp; AGENT CONTROLS
+          <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-slatecut-dark text-cream">
+            EMBEDDED SAAS AGENTS &amp; PERMISSION RISK
           </span>
-          <span class="text-xs text-cornflower-dark font-medium">Hatz AI 50% Autonomy &bull; Gemini 4 Live Translate &bull; Copilot Window</span>
+          <span class="text-xs text-slatecut-mid font-medium">Meta Muse (7 New SaaS Links) &bull; Meta One Testing &bull; Least-Privilege Guardrails</span>
         </div>
-        <h3 class="text-xl font-bold text-charcoal font-heading mb-2">
-          Half of SMB Platform Activity Is Already Autonomous—Raising the Stakes for Permission &amp; Spend Controls
+        <h3 class="text-xl font-bold text-slatecut-deep font-heading mb-2">
+          Agents Enter Payroll, Accounting &amp; CRM Directly—Amplifying Setup &amp; Permission Risks
         </h3>
-        <p class="text-sm text-ebony leading-relaxed mb-4">
-          December 3 platform data from <strong>Hatz AI</strong> revealed that roughly half of small-business AI tasks on its platform are now autonomous, proving lean teams hit multi-step budgeting and approval challenges almost immediately—even as turnkey voice translation and bundled suite promotions lower adoption barriers.
+        <p class="text-sm text-slatecut-deep/90 leading-relaxed mb-4">
+          On December 10, Meta expanded Muse with seven new connectors across <strong>Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk</strong> (joining Shopify and Slack) and began testing Muse in eligible Meta One plans ($14.99/mo up to 20 users). Yet Salesforce's survey of 3,100 SMB leaders shows execution readiness lags badly behind adoption.
         </p>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
           <div class="p-4 bg-taupe-50 rounded-lg border border-taupe-light">
-            <span class="text-charcoal font-bold text-sm block mb-1">Gemini 4 Live Translate Pilots</span>
-            <p class="text-ebony/85 leading-relaxed">Rolling out in Google Translate (Android/iOS with standard headphones) and eligible Google Meet accounts across 63 languages. Verify admin settings, test headsets, and establish confidentiality rules given SynthID watermarking.</p>
+            <span class="text-slatecut-dark font-bold text-sm block mb-1">The 54% Configuration Gap</span>
+            <p class="text-slatecut-deep/85 leading-relaxed">90% of SMBs use AI and 50% deploy agents (89% raising 2027 budgets), yet <strong>54% overall—and 53% of active agent users—lack internal expertise</strong> to configure them properly.</p>
           </div>
           <div class="p-4 bg-taupe-50 rounded-lg border border-taupe-light">
-            <span class="text-cornflower-dark font-bold text-sm block mb-1">Mandatory Agent Guardrails</span>
-            <p class="text-ebony/85 leading-relaxed">Whether using AWS Greenlight/Bedrock Gateway or lightweight SaaS automations, enforce strict permission boundaries, API spending caps, and human sign-off before agents issue refunds or contact customers.</p>
+            <span class="text-slatecut-mid font-bold text-sm block mb-1">High-Stakes Write Access</span>
+            <p class="text-slatecut-deep/85 leading-relaxed">Connecting one assistant to Gusto payroll, Xero accounting, HubSpot CRM, and Zendesk boosts satisfaction (+15–18% in Salesforce data) but risks unauthorized payments or customer emails without read-only defaults.</p>
           </div>
           <div class="p-4 bg-taupe-50 rounded-lg border border-taupe-light">
-            <span class="text-charcoal font-bold text-sm block mb-1">M365 Copilot Promo Window</span>
-            <p class="text-ebony/85 leading-relaxed">Microsoft 365 Copilot Business promotional terms for eligible 1–300 seat annual plans expire <strong>December 31, 2026</strong>—benchmark real team usage against standard list tiers before year-end renewal lock-in.</p>
+            <span class="text-slatecut-dark font-bold text-sm block mb-1">2-Week Baseline Discipline</span>
+            <p class="text-slatecut-deep/85 leading-relaxed">Benchmark a process manually for two weeks, pilot read-only retrieval or summaries for two weeks, and exclude unsupervised 24-hour Persistent Mode from live financial workflows.</p>
           </div>
         </div>
       </div>
 
       <!-- Strategic Call to Action for Tech -->
-      <div class="p-5 rounded-xl bg-charcoal-50 border border-charcoal/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="p-5 rounded-xl bg-bluegray-50 border border-bluegray flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <h4 class="text-sm font-bold text-charcoal font-heading">Are autonomous workflows outpacing your model lifecycle, PQC, and cost controls?</h4>
-          <p class="text-xs text-ebony/85">Architect governed agent rollouts with smart routing, session spend caps, and vendor cryptographic verification before scaling production workflows.</p>
+          <h4 class="text-sm font-bold text-slatecut-deep font-heading">Bridging the 54% agent-configuration gap before scaling into payroll, CRM &amp; support?</h4>
+          <p class="text-xs text-slatecut-deep/85">Audit true cost-per-verified-outcome, December 15 model routing, and least-privilege agent gates with a structured rollout blueprint.</p>
         </div>
-        <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-charcoal hover:bg-charcoal-dark text-white text-xs font-semibold whitespace-nowrap shadow transition">
+        <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-slatecut-dark hover:bg-slatecut-deep text-cream text-xs font-semibold whitespace-nowrap shadow transition">
           Commission an AI Strategy Roadmap &rarr;
         </a>
       </div>
@@ -449,25 +448,25 @@
       <div class="bg-white rounded-xl border border-taupe-light p-6 shadow-sm">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
           <div>
-            <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-cornflower text-white">
-              CODING AGENTS, INFERENCE &amp; VALUATION SCRUTINY
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-slatecut-mid text-white">
+              THE TWO-TRACK AI INFRASTRUCTURE MARKET
             </span>
-            <h3 class="text-xl font-bold text-charcoal font-heading mt-1">
-              Capital Concentrates in Applied Execution Amid Frontier Lab Pushback (Nov 28 – Dec 4, 2026)
+            <h3 class="text-xl font-bold text-slatecut-deep font-heading mt-1">
+              Cash-Rich Silicon Surges as 4.00%–4.25% Fed Rates Expose Leveraged Neocloud Risk (Dec 5–11, 2026)
             </h3>
           </div>
           <div class="flex items-center space-x-2">
-            <button onclick="setChartMode('venture')" id="chartBtnVenture" class="px-3 py-1.5 rounded text-xs font-semibold bg-charcoal text-white shadow-sm transition">
-              VC &amp; Equity Rounds ($M)
+            <button onclick="setChartMode('venture')" id="chartBtnVenture" class="px-3 py-1.5 rounded text-xs font-semibold bg-slatecut-dark text-cream shadow-sm transition">
+              Private Venture &amp; Cyber ($M)
             </button>
-            <button onclick="setChartMode('macro')" id="chartBtnMacro" class="px-3 py-1.5 rounded text-xs font-semibold bg-taupe-50 text-ebony border border-taupe-light hover:bg-taupe-100 transition">
-              Valuations &amp; Benchmarks ($B)
+            <button onclick="setChartMode('macro')" id="chartBtnMacro" class="px-3 py-1.5 rounded text-xs font-semibold bg-taupe-50 text-slatecut-deep border border-taupe-light hover:bg-taupe-100 transition">
+              Silicon, Debt &amp; Valuations ($B)
             </button>
           </div>
         </div>
 
-        <p class="text-sm text-ebony leading-relaxed mb-5">
-          Private investors committed <strong>$3 billion rounds each</strong> to software-engineering agent leader <strong>Cognition AI ($78B valuation)</strong> and inference platform <strong>Baseten ($26B–$30B tranches)</strong>, plus $50M to detection startup Pangram—even as <strong>OpenAI</strong> faced resistance to a $20B raise at $1.25T (~$50B Nov ARR) and <strong>Nscale</strong> deferred its IPO to Q1 2027.
+        <p class="text-sm text-slatecut-deep/90 leading-relaxed mb-5">
+          The Federal Reserve's December 9 rate hike to <strong>4.00%–4.25%</strong> sharpened a stark market split: cash-generative <strong>Broadcom</strong> surged on $22.3B in quarterly AI chip sales (+245%), while <strong>Nscale paused its 8GW West Virginia Monarch campus</strong> despite $44.6B in conditional Anthropic contracts, and private capital rotated into modular power (<strong>Giga Energy $465M</strong>), spatial sensing (<strong>ZaiNar $190M</strong>), and AI cybersecurity ($2.15B YTD).
         </p>
 
         <!-- Chart Container -->
@@ -478,68 +477,69 @@
         <!-- Deal Breakdown Cards -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
           
-          <div class="p-4 rounded-lg border-2 border-charcoal bg-charcoal-50/40">
+          <div class="p-4 rounded-lg border-2 border-slatecut-dark bg-bluegray-50/40">
             <div class="flex items-center justify-between mb-1">
-              <span class="font-bold text-charcoal text-sm">Cognition AI (Devin)</span>
-              <span class="px-2 py-0.5 rounded bg-charcoal text-white font-mono font-bold">&gt;$3,000M Equity</span>
+              <span class="font-bold text-slatecut-deep text-sm">Broadcom AI Silicon Surge</span>
+              <span class="px-2 py-0.5 rounded bg-slatecut-dark text-cream font-mono font-bold">$22.3B Q4 (+245%)</span>
             </div>
-            <div class="text-cornflower-dark font-semibold text-[11px] mb-2">$78B Valuation (Dec 3) &bull; &gt;$6B Raised in 2026</div>
-            <p class="text-ebony/85 leading-relaxed">
-              Led by Founders Fund, General Catalyst, Lightspeed, Khosla &amp; Avenir (~55.7x &gt;$1.4B reported ARR, up from $900M in Sept). Daily merged Devin PRs +95%, session cost efficiency +40%, and Devin Security 2.0 scans jumped 5x in two months.
+            <div class="text-slatecut-mid font-semibold text-[11px] mb-2">FY27 AI Guidance Raised to $125B &bull; $13.3B FCF</div>
+            <p class="text-slatecut-deep/85 leading-relaxed">
+              Q4 FY26 revenue jumped 97% to $35.442B as a fourth major custom-silicon client entered volume production, lifting shares +2% alongside an 11% dividend hike and self-funding balance sheet.
             </p>
           </div>
 
           <div class="p-4 rounded-lg border border-taupe-light bg-taupe-50/60">
             <div class="flex items-center justify-between mb-1">
-              <span class="font-bold text-charcoal text-sm">Baseten (Series G)</span>
-              <span class="px-2 py-0.5 rounded bg-cornflower text-white font-mono font-bold">$3,000M</span>
+              <span class="font-bold text-slatecut-deep text-sm">Nvidia Filing &amp; Guarantees</span>
+              <span class="px-2 py-0.5 rounded bg-slatecut-mid text-white font-mono font-bold">$118B Exposure</span>
             </div>
-            <div class="text-cornflower-dark font-semibold text-[11px] mb-2">$26B &amp; $30B Tranches &bull; Sands &amp; Altimeter</div>
-            <p class="text-ebony/85 leading-relaxed">
-              Announced Dec 3 with General Atlantic participating, lifting cumulative funding past $5B. The $30B upper tranche is ~2.3x its $13B June valuation as open-weight and specialized models drive low-latency inference demand.
+            <div class="text-slatecut-mid font-semibold text-[11px] mb-2">$115.8B Qtr Rev (+103%) &bull; Shares -5.5%</div>
+            <p class="text-slatecut-deep/85 leading-relaxed">
+              Despite $130B Q4 guidance, Nvidia's delayed Form 10-Q flagged up to $118B in max gross guarantee exposure, internal-control weaknesses, federal export subpoenas, and an executive equity forfeiture.
             </p>
           </div>
 
           <div class="p-4 rounded-lg border border-taupe-light bg-taupe-50/60">
             <div class="flex items-center justify-between mb-1">
-              <span class="font-bold text-charcoal text-sm">Pangram (Series A)</span>
-              <span class="px-2 py-0.5 rounded bg-charcoal text-white font-mono font-bold">$50M</span>
+              <span class="font-bold text-slatecut-deep text-sm">Nscale Monarch Pause &amp; CoreWeave</span>
+              <span class="px-2 py-0.5 rounded bg-slatecut-dark text-cream font-mono font-bold">$44.6B Conditional</span>
             </div>
-            <div class="text-cornflower-dark font-medium text-[11px] mb-2">a16z-Led (Dec 3) &bull; AI Content Detection</div>
-            <p class="text-ebony/85 leading-relaxed">
-              Backed by Andreessen Horowitz, FirstMark, Menlo, ScOp &amp; Haystack for text, image, and video detection as EU Article 50 compliance activates (reported 99.59% on GPT-6 Astra 986-prompt benchmark).
+            <div class="text-slatecut-mid font-medium text-[11px] mb-2">8GW Campus Paused Dec 9 &bull; 5% Bond Yields</div>
+            <p class="text-slatecut-deep/85 leading-relaxed">
+              Nscale halted West Virginia construction (Bldg 1 est. $10B–$10.5B) lacking committed financing despite conditional Anthropic deals. CoreWeave ($132.5B backlog, $14.2B debt vs $7.4B cash, $846M qtr interest) slid as BNEF warned of 18&times; 2030 debt maturities.
             </p>
           </div>
 
           <div class="p-4 rounded-lg border border-taupe-light bg-taupe-50/60">
             <div class="flex items-center justify-between mb-1">
-              <span class="font-bold text-charcoal text-sm">OpenAI Raise Pushback</span>
-              <span class="px-2 py-0.5 rounded bg-ebony text-white font-mono font-bold">Up to $20B Target</span>
+              <span class="font-bold text-slatecut-deep text-sm">Giga Energy (Modular Power)</span>
+              <span class="px-2 py-0.5 rounded bg-slatecut-mid text-white font-mono font-bold">$465M Combined</span>
             </div>
-            <div class="text-ebony/80 font-medium text-[11px] mb-2">$1.25T Target Val &bull; ~$50B Nov ARR (-20% vs Plan)</div>
-            <p class="text-ebony/85 leading-relaxed">
-              FT (Dec 1) reported investor doubts over OpenAI's $1.25T target valuation, followed by WSJ reporting ~$50B annualized revenue at Nov-end—nearly 20% below internal Q4 projections. Separately advancing Promptfoo security acquisition.
+            <div class="text-slatecut-mid font-medium text-[11px] mb-2">Includes $155M Series B (CIV) &bull; &gt;7 GW Pipeline</div>
+            <p class="text-slatecut-deep/85 leading-relaxed">
+              Houston-based Giga Energy raised $465M in debt and equity to deploy factory-built modular data centers targeting 9-month delivery across 14 powered U.S. sites, bypassing multi-year grid waits.
             </p>
           </div>
 
           <div class="p-4 rounded-lg border border-taupe-light bg-taupe-50/60">
             <div class="flex items-center justify-between mb-1">
-              <span class="font-bold text-charcoal text-sm">Anthropic &amp; Nscale Benchmarks</span>
-              <span class="px-2 py-0.5 rounded bg-cornflower-dark text-white font-mono font-bold">$131.9B Cash / IPO Delay</span>
+              <span class="font-bold text-slatecut-deep text-sm">ZaiNar (Spatial Sensing)</span>
+              <span class="px-2 py-0.5 rounded bg-slatecut-dark text-cream font-mono font-bold">$190M Series A2</span>
             </div>
-            <p class="text-ebony/85 leading-relaxed mt-1">
-              Anthropic's $83 Nov 19 IPO (~$81.3B raised at $1.5T val) left $95.6B cash + $36.3B short-term investments as of Sept 30. Meanwhile, GPU-cloud firm Nscale deferred its IPO to Q1 2027 amid $30B data-center funding needs.
+            <div class="text-slatecut-mid font-medium text-[11px] mb-2">$3.5B Valuation &bull; Belmont Physical AI</div>
+            <p class="text-slatecut-deep/85 leading-relaxed">
+              Spatial-sensing and physical-AI infrastructure leader ZaiNar closed $190M at a $3.5B valuation, underscoring investor appetite for deterministic real-world positioning and edge infrastructure.
             </p>
           </div>
 
-          <div class="p-4 rounded-lg border border-cornflower bg-cornflower-50/40">
+          <div class="p-4 rounded-lg border border-bluegray bg-bluegray-50/50">
             <div class="flex items-center justify-between mb-1">
-              <span class="font-bold text-charcoal text-sm">Macro &amp; Berkshire Alphabet</span>
-              <span class="px-2 py-0.5 rounded bg-cornflower text-white font-mono font-bold">82.7% VC / $37.8B</span>
+              <span class="font-bold text-slatecut-deep text-sm">AI Cybersecurity Funding Boom</span>
+              <span class="px-2 py-0.5 rounded bg-slatecut-mid text-white font-mono font-bold">$2.15B (8M 2026)</span>
             </div>
-            <div class="text-cornflower-dark font-bold text-[11px] mb-2">Stanford $581.69B &amp; IMF Debt Shift</div>
-            <p class="text-ebony/85 leading-relaxed">
-              AI captured 82.7% of U.S. VC value through Sept 2026 (following $581.69B global corporate AI spend in 2025). Following Dec 1's announcement of Warren Buffett's death, Berkshire's Alphabet stake stood at $37.8B (June 30, including a $10B placement).
+            <div class="text-slatecut-dark font-bold text-[11px] mb-2">119 Deals &bull; &gt;2&times; Full-Year 2025 ($933M)</div>
+            <p class="text-slatecut-deep/85 leading-relaxed">
+              Dealroom tracked $2.15B across 119 AI cybersecurity rounds in the first eight months of 2026—surpassing double full-year 2025's $933M as cryptographic and agentic threats reshape budgets.
             </p>
           </div>
 
@@ -547,12 +547,12 @@
       </div>
 
       <!-- Strategic Call to Action for Investment -->
-      <div class="p-5 rounded-xl bg-charcoal-50 border border-charcoal/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="p-5 rounded-xl bg-bluegray-50 border border-bluegray flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <h4 class="text-sm font-bold text-charcoal font-heading">Capital markets are demanding verified unit economics—not just 55x hype.</h4>
-          <p class="text-xs text-ebony/85">Validate 3–5 high-ROI AI initiatives, model inference throughput costs, and vendor compliance before committing capital.</p>
+          <h4 class="text-sm font-bold text-slatecut-deep font-heading">Are your critical AI vendors financially durable—and portable if cloud capacity stalls?</h4>
+          <p class="text-xs text-slatecut-deep/85">Prioritize 3–5 verified high-ROI use cases and build multi-provider portability before committing multi-year AI budgets in 2027.</p>
         </div>
-        <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-charcoal hover:bg-charcoal-dark text-white text-xs font-semibold whitespace-nowrap shadow transition">
+        <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-slatecut-dark hover:bg-slatecut-deep text-cream text-xs font-semibold whitespace-nowrap shadow transition">
           Schedule an AI Opportunity Sprint &rarr;
         </a>
       </div>
@@ -564,44 +564,44 @@
       
       <div class="bg-white rounded-xl border border-taupe-light p-6 shadow-sm">
         <div class="flex items-center space-x-2 mb-2">
-          <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-charcoal text-white">
-            CRYPTOGRAPHIC SECURITY, EXPORT CONTROLS &amp; STATUTORY LAW
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-slatecut-dark text-cream">
+            CRYPTOGRAPHY, STRICT SOFTWARE LIABILITY &amp; GRID LAW
           </span>
-          <span class="text-xs text-cornflower-dark font-medium">NSA/CISA/ONCD PQC &bull; Nvidia Congress Hearings &bull; EU Dec 2 Deadlines</span>
+          <span class="text-xs text-slatecut-mid font-medium">Dec 5 Joint Disclosure &bull; EU Dir. 2024/2853 &bull; BAAJA &amp; Chip Telemetry</span>
         </div>
-        <h3 class="text-xl font-bold text-charcoal font-heading mb-3">
-          Federal PQC Warnings, Nvidia Export-Control Grillings &amp; Binding EU Enforcement
+        <h3 class="text-xl font-bold text-slatecut-deep font-heading mb-3">
+          Cryptographic Disclosures, Strict EU Software Liability &amp; Federal Grid Protections Take Hold
         </h3>
         
-        <p class="text-sm text-ebony leading-relaxed mb-6">
-          Global governance shifted from voluntary guidance to immediate operational liability across four fronts: U.S. national security PQC acceleration, 15 hours of Congressional testimony scrutinizing Nvidia's export oversight, binding December 2 EU AI Act marking and Article 5 bans, and a Third Circuit appellate copyright milestone.
+        <p class="text-sm text-slatecut-deep/90 leading-relaxed mb-6">
+          Policymakers moved from theoretical risk frameworks to concrete rules spanning encryption agility, no-fault software defect liability, remote cloud GPU controls, and bans on shifting AI power costs onto retail utility customers.
         </p>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
           
-          <div class="p-5 rounded-lg border-l-4 border-cornflower bg-cornflower-50/40">
+          <div class="p-5 rounded-lg border-l-4 border-bluegray-dark bg-bluegray-50/50">
             <div class="flex items-center justify-between mb-2">
-              <h4 class="font-bold text-charcoal font-heading text-sm">U.S. &amp; Allied PQC Acceleration (Dec 2–3)</h4>
-              <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-cornflower text-white">CNSA 2.0 / 2027</span>
+              <h4 class="font-bold text-slatecut-deep font-heading text-sm">Dec 5 Cryptography Disclosure &amp; Policy Pushback</h4>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-slatecut-mid text-white">H1 2027 Target</span>
             </div>
-            <p class="text-xs text-ebony/90 leading-relaxed mb-2">
-              NSA, CISA, and ONCD stated frontier AI breakthroughs affect some deployed cryptography (while posing no immediate widespread threat), urging migration under EO 14412 and NSA PP-26-4956 ahead of the 2027 CNSA 2.0 procurement gate. Eight tech firms endorsed faster NIST PQC rollout, Cloudflare moved its full target from 2029 to 2027, and U.K. NCSC cited ~70% U.K. web traffic PQC coverage.
+            <p class="text-xs text-slatecut-deep/90 leading-relaxed mb-2">
+              OpenAI and Anthropic confirmed unreleased models found math weaknesses in deployed internet cryptography (NIST PQC unaffected), accelerating internal upgrades to H1 2027. On Dec 8, Anthropic banned novel crypto-attack generation and Microsoft urged H1 2027 federal safety laws, while Dec 11 saw CA Gov. Newsom order shutoff/RSI rules—prompting <strong>42 cryptographers</strong> (Hellman, Schneier, Boneh, Dwork) to warn blanket bans harm defense.
             </p>
-            <div class="text-[11px] text-charcoal font-semibold border-t border-taupe-light pt-2">
-              <strong>Research Coordination:</strong> Dec 4 media reports (NYT/The Information via India Today) stated U.S. officials asked OpenAI and Anthropic to pause certain cryptography work and coordinate future research.
+            <div class="text-[11px] text-slatecut-dark font-semibold border-t border-taupe-light pt-2">
+              <strong>Browser &amp; Gov Clocks:</strong> Inventory ECDSA P-256 certificate authority keys ahead of Jan 1, 2027 NSS rules and Chrome/Edge's March 15, 2027 restrictions.
             </div>
           </div>
 
-          <div class="p-5 rounded-lg border-l-4 border-charcoal bg-charcoal-50/50">
+          <div class="p-5 rounded-lg border-l-4 border-slatecut-dark bg-taupe-50/60">
             <div class="flex items-center justify-between mb-2">
-              <h4 class="font-bold text-charcoal font-heading text-sm">Nvidia Congressional Export Hearings (Dec 1–3)</h4>
-              <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-charcoal text-white">NVDA -3.06% ($147.08)</span>
+              <h4 class="font-bold text-slatecut-deep font-heading text-sm">EU Strict Product Liability Directive (Dec 9)</h4>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-slatecut-dark text-cream">Dir. (EU) 2024/2853</span>
             </div>
-            <p class="text-xs text-ebony/90 leading-relaxed mb-2">
-              CEO Jensen Huang faced a 12-hour closed House interview (Dec 1) and a ~3-hour Senate Banking Committee hearing (Dec 3), acknowledging computers with Nvidia chips had likely been smuggled into China while stating Nvidia lacks full visibility past server OEMs. Lawmakers also probed ties and personal devices left with former Megaspeed executive Alice Huang.
+            <p class="text-xs text-slatecut-deep/90 leading-relaxed mb-2">
+              National transposition hit its Dec 9 deadline (implementation varies by member state), extending strict, no-fault liability to standalone, embedded, and cloud software/AI (excluding non-commercial open source) for defective updates, missing security patches, and post-release ML behavior.
             </p>
-            <div class="text-[11px] text-cornflower-dark font-semibold border-t border-taupe-light pt-2">
-              <strong>Internal Friction:</strong> Rep. Meeks noted Huang pointed to GC Tim Teter on export oversight, while Teter told House interviewers on Dec 2 the responsibility was not his—deepening scrutiny of cloud compute access and board oversight.
+            <div class="text-[11px] text-slatecut-mid font-semibold border-t border-taupe-light pt-2">
+              <strong>Global Contrast:</strong> Claimants need only prove damage, defect, and causation (no negligence required)—unlike China's Supreme People's Court retaining fault-based Civil Code Art. 1165.
             </div>
           </div>
 
@@ -610,38 +610,38 @@
         <!-- Regulatory Actions Table -->
         <div class="overflow-x-auto rounded-lg border border-taupe-light">
           <table class="min-w-full text-xs text-left">
-            <thead class="bg-taupe-50 text-charcoal font-bold border-b border-taupe-light">
+            <thead class="bg-taupe-50 text-slatecut-deep font-bold border-b border-taupe-light">
               <tr>
                 <th class="px-4 py-3">Jurisdiction / Body</th>
-                <th class="px-4 py-3">Legal Action &amp; Effective Date</th>
-                <th class="px-4 py-3">Scope &amp; Requirements</th>
-                <th class="px-4 py-3">Compliance &amp; Financial Exposure</th>
+                <th class="px-4 py-3">Rule / Order &amp; Date</th>
+                <th class="px-4 py-3">Core Mandate</th>
+                <th class="px-4 py-3">2027 Business Impact</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-taupe-light bg-white text-ebony/90">
+            <tbody class="divide-y divide-taupe-light bg-white text-slatecut-deep/90">
               <tr>
-                <td class="px-4 py-2.5 font-bold text-charcoal">European Union (Reg. 2026/1744)</td>
-                <td class="px-4 py-2.5">Digital Omnibus AI Act Dec 2 Gate (Art. 111(4), Art. 50(2), Art. 5)</td>
-                <td class="px-4 py-2.5">Grace period ended for pre-Aug 2026 systems: mandatory machine-readable marking for synthetic media + bans on non-consensual intimate imagery &amp; CSAM.</td>
-                <td class="px-4 py-2.5 font-semibold text-cornflower-dark">Fines up to &euro;7.5M or 1% global turnover; Annex III high-risk due Dec 2, 2027 (SME simplified QMS included).</td>
+                <td class="px-4 py-2.5 font-bold text-slatecut-deep">U.S. Congress (BAAJA)</td>
+                <td class="px-4 py-2.5">Bipartisan American Affordability &amp; Jobs Act (signed Dec 3)</td>
+                <td class="px-4 py-2.5">Bars shifting incremental data-center power costs to utility ratepayers (no 20 MW exemption); speeds NEPA permitting.</td>
+                <td class="px-4 py-2.5">150-day judicial review cap; Jan 1, 2027 EIA reporting rules; FERC transmission pricing reforms pending.</td>
               </tr>
               <tr>
-                <td class="px-4 py-2.5 font-bold text-charcoal">U.S. Third Circuit Court of Appeals</td>
-                <td class="px-4 py-2.5"><em>Thomson Reuters v. Ross Intelligence</em> rehearing denied (Dec 2)</td>
-                <td class="px-4 py-2.5">Preserves Sept panel ruling rejecting fair use for training a commercial, non-generative legal search AI on copyrighted Westlaw headnotes.</td>
-                <td class="px-4 py-2.5">Strengthens specialized publisher licensing leverage; Ross counsel plans U.S. Supreme Court cert petition.</td>
+                <td class="px-4 py-2.5 font-bold text-slatecut-deep">U.S. Commerce / UK / Nvidia</td>
+                <td class="px-4 py-2.5">Remote Cloud Chip Controls (Nov 19 / Dec 1) &amp; Fleet Telemetry</td>
+                <td class="px-4 py-2.5">Restricts remote access to advanced chips; Nvidia mandating Fleet Intelligence location verification on non-U.S. neoclouds.</td>
+                <td class="px-4 py-2.5 font-semibold text-slatecut-dark">Expect strict cloud KYC, workload location attestation, and ongoing DOJ/SEC export enforcement.</td>
               </tr>
               <tr>
-                <td class="px-4 py-2.5 font-bold text-charcoal">NSA / CISA / ONCD &amp; U.K. NCSC</td>
-                <td class="px-4 py-2.5">Joint Advisory &amp; NSA PP-26-4956 (Dec 2–3)</td>
-                <td class="px-4 py-2.5">Urges immediate transition planning to NIST PQC standards, prioritizing long-lived encrypted data and hard-to-patch firmware.</td>
-                <td class="px-4 py-2.5">2027 CNSA 2.0 federal procurement gate; Cloudflare requiring critical vendors to use PQC in 2027; U.K. priority systems by 2031.</td>
+                <td class="px-4 py-2.5 font-bold text-slatecut-deep">State of California</td>
+                <td class="px-4 py-2.5">Gov. Newsom Executive Order (Dec 11)</td>
+                <td class="px-4 py-2.5">Directs agencies to draft emergency shutoff guides, RSI monitoring metrics, and state encryption upgrades.</td>
+                <td class="px-4 py-2.5">Sets state-level procurement benchmarks for frontier labs and critical infrastructure suppliers.</td>
               </tr>
               <tr>
-                <td class="px-4 py-2.5 font-bold text-charcoal">U.S. House &amp; Senate Banking</td>
-                <td class="px-4 py-2.5">Semiconductor Export-Control Oversight (Dec 1–3)</td>
-                <td class="px-4 py-2.5">Examining downstream hardware diversion to China, Singapore cloud entity Megaspeed, and remote overseas cloud compute access.</td>
-                <td class="px-4 py-2.5">Expect stricter KYC, customer verification, and board-level compliance duties across hardware &amp; cloud operators.</td>
+                <td class="px-4 py-2.5 font-bold text-slatecut-deep">Microsoft / U.S. Congress</td>
+                <td class="px-4 py-2.5">Federal AI Safety Legislative Proposal (Dec 8)</td>
+                <td class="px-4 py-2.5">Urges H1 2027 bipartisan bill covering cryptographic risk, independent emergency controls, and national resilience.</td>
+                <td class="px-4 py-2.5">Regional reports also note Chinese labs MiniMax &amp; DeepSeek tightening open-weight safety posture.</td>
               </tr>
             </tbody>
           </table>
@@ -650,12 +650,12 @@
       </div>
 
       <!-- Strategic Call to Action for Policy -->
-      <div class="p-5 rounded-xl bg-charcoal-50 border border-charcoal/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="p-5 rounded-xl bg-bluegray-50 border border-bluegray flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <h4 class="text-sm font-bold text-charcoal font-heading">Need an immediate PQC vendor roadmap, EU Article 50 audit, or AI governance playbook?</h4>
-          <p class="text-xs text-ebony/85">Establish Responsible AI oversight, vendor cryptographic questionnaires, and compliant synthetic-media workflows before procurement or regulatory audits hit.</p>
+          <h4 class="text-sm font-bold text-slatecut-deep font-heading">Preparing TLS chains, patch SLAs, and EU software-liability governance for 2027?</h4>
+          <p class="text-xs text-slatecut-deep/85">Embed encryption-migration tracking, vendor contract protections, and responsible AI governance before Q1 2027 deadlines take bite.</p>
         </div>
-        <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-charcoal hover:bg-charcoal-dark text-white text-xs font-semibold whitespace-nowrap shadow transition">
+        <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-slatecut-dark hover:bg-slatecut-deep text-cream text-xs font-semibold whitespace-nowrap shadow transition">
           Retain Fractional AI Leadership &rarr;
         </a>
       </div>
@@ -667,71 +667,71 @@
       
       <div class="bg-white rounded-xl border border-taupe-light p-6 shadow-sm">
         <div class="flex items-center space-x-2 mb-2">
-          <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-ebony text-white">
-            LABOR CHURN, ACCESSIBILITY &amp; COMPLIANCE OVERHEAD
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-slatecut-deep text-cream">
+            WORKFORCE PIPELINE, CONCENTRATION &amp; POWER EXTERNALITIES
           </span>
-          <span class="text-xs text-cornflower-dark font-medium">75,321 Planned Cuts &bull; 181K Initial Claims &bull; Offline &amp; Assistive AI</span>
+          <span class="text-xs text-slatecut-mid font-medium">OECD 71% Stable / 47% Junior Impact &bull; +15% NoVA Power &bull; Verified Trust</span>
         </div>
-        <h3 class="text-xl font-bold text-charcoal font-heading mb-3">
-          AI Job-Cut Announcements Spike 71% MoM Even as Unemployment Claims Hit 1969 Lows
+        <h3 class="text-xl font-bold text-slatecut-deep font-heading mb-3">
+          Early-Career Pipelines Erode Quietly as Hardware Concentration &amp; Power Prices Draw Scrutiny
         </h3>
         
-        <p class="text-sm text-ebony leading-relaxed mb-6">
-          Labor metrics revealed structural reorganization rather than straightforward job collapse: employer-attributed AI layoff announcements surged in November while initial jobless filings hit a multi-decade low, continuing claims climbed, and accessible multimodal tools unlocked real-world utility for blind users and low-connectivity clinics.
+        <p class="text-sm text-slatecut-deep/90 leading-relaxed mb-6">
+          OECD employer surveys confirm broad headcount stability near 4.0% U.S. unemployment, yet the tasks most readily automated are entry-level roles—threatening tomorrow's mentorship pipeline—while hyperscale chip concentration and rising wholesale electricity rates intensify public scrutiny.
         </p>
 
         <!-- 3 Core Impact Metrics -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
           
           <div class="p-4 rounded-lg bg-taupe-50 border border-taupe-light">
-            <div class="text-xs font-bold text-cornflower-dark uppercase">Nov AI-Linked Announcements</div>
-            <div class="text-2xl font-extrabold text-charcoal font-heading mt-1">20,992 (28%)</div>
-            <p class="text-xs text-ebony/85 mt-2 leading-relaxed">
-              Challenger logged 75,321 total U.S. cut plans in Nov (+71% MoM; highest Nov since 2022), with 20,992 citing AI—up from 1,265 in Oct (142,393 YTD, ~20% of 692,510 cuts; tech 178,450 YTD, +16% YoY). Hiring plans rose +152% YoY to 22,884.
+            <div class="text-xs font-bold text-slatecut-mid uppercase">OECD Hiring vs. Junior Erosion</div>
+            <div class="text-2xl font-extrabold text-slatecut-deep font-heading mt-1">71% Flat / 47% Jr.</div>
+            <p class="text-xs text-slatecut-deep/85 mt-2 leading-relaxed">
+              OECD finds 71% of AI adopters expect no 12-month headcount change (19% growth, 9% cuts). Yet among firms cutting roles, <strong>47% hit early-career staff vs 9% experienced</strong> (1.7% overall), CS enrollments fell 12% YoY, and WEF notes 53% see skill-erosion risk while only 29% act.
             </p>
           </div>
 
           <div class="p-4 rounded-lg bg-taupe-50 border border-taupe-light">
-            <div class="text-xs font-bold text-charcoal uppercase">Claims vs. Re-Employment Lag</div>
-            <div class="text-2xl font-extrabold text-charcoal font-heading mt-1">181K / 1.73M</div>
-            <p class="text-xs text-ebony/85 mt-2 leading-relaxed">
-              Weekly initial claims fell to 181,000 (lowest since May 1969), yet continuing claims rose +44k to 1.73M and BLS payrolls were nearly flat (-6,000 nonfarm vs ADP +76,000 private). Goldman tied 208K cuts to AI since 2023 while India's Naukri AI/ML hiring jumped +32% YoY.
+            <div class="text-xs font-bold text-slatecut-dark uppercase">Concentration &amp; Power Costs</div>
+            <div class="text-2xl font-extrabold text-slatecut-deep font-heading mt-1">36% / +15% Power</div>
+            <p class="text-xs text-slatecut-deep/85 mt-2 leading-relaxed">
+              Just 3 customers drove 36% of Nvidia's $115.8B revenue (14%, 11%, 11%), reinforcing cash-rich concentration. Meanwhile, a Dallas Fed paper estimates data centers lifted wholesale electricity <strong>+6.9% nationally and +15% in northern Virginia</strong> by 2025.
             </p>
           </div>
 
           <div class="p-4 rounded-lg bg-taupe-50 border border-taupe-light">
-            <div class="text-xs font-bold text-ebony uppercase">Accessibility &amp; Market Friction</div>
-            <div class="text-2xl font-extrabold text-charcoal font-heading mt-1">$580M / Offline Edge</div>
-            <p class="text-xs text-ebony/85 mt-2 leading-relaxed">
-              Aira is prototyping Gemini 4 Live proactive video to narrate surroundings for blind/low-vision users unprompted and MedGemma 2 runs offline for clinics—while cryptography confusion coincided with ~$580M in leveraged crypto liquidations and daily PQC/EU marking checks.
+            <div class="text-xs font-bold text-slatecut-deep uppercase">Evidence vs. Market Panic</div>
+            <div class="text-2xl font-extrabold text-slatecut-deep font-heading mt-1">$40,900 BTC Dip</div>
+            <p class="text-xs text-slatecut-deep/85 mt-2 leading-relaxed">
+              Bitcoin reportedly slid toward $40,900 amid quantum-migration anxiety, while speculative coverage of Anthropic's 69% RSI scenario and blanket-ban debates proved why credible, evidence-based technical disclosures are vital to market trust.
             </p>
           </div>
 
         </div>
 
         <!-- 4 Immediate SMB Actions -->
-        <div class="p-5 rounded-xl bg-cornflower-50/50 border border-cornflower/30">
-          <h4 class="text-sm font-bold text-charcoal font-heading mb-2 flex items-center">
-            <span class="w-2.5 h-2.5 rounded-full bg-cornflower mr-2"></span>
-            4 Priority Actions for SMBs (Next 30 Days)
+        <div class="p-5 rounded-xl bg-bluegray-50/70 border border-bluegray">
+          <h4 class="text-sm font-bold text-slatecut-deep font-heading mb-2 flex items-center">
+            <span class="w-2.5 h-2.5 rounded-full bg-slatecut-mid mr-2"></span>
+            4 Priority Actions for SMBs Preparing 2027 Budgets
           </h4>
-          <ol class="text-xs text-ebony/90 space-y-2 list-decimal list-inside leading-relaxed">
-            <li><strong>Inventory Cryptographic &amp; Vendor PQC Dependencies:</strong> Map SaaS tools, remote VPNs, payment gateways, TLS certificates, and aging firmware holding multiyear IP or regulated customer data; request NIST-aligned PQC migration dates at renewal (prioritizing Cloudflare's 2027 target).</li>
-            <li><strong>Put Guardrails Around Autonomous Workflows:</strong> With ~50% of SMB platform tasks now autonomous, establish explicit permission boundaries, API spending caps, and human sign-off rules for client messaging, refunds, and financial changes.</li>
-            <li><strong>Audit EU-Facing Content Marking &amp; Model Deprecations:</strong> Verify whether Article 50(2) machine-readable marking or SynthID disclosure rules affect your public assets, and check custom codebases for the Nov 30 Claude Sonnet 4.5 retirement and Dec 1 Gemini 4 routing updates.</li>
-            <li><strong>Run Focused Voice &amp; Suite Pilots Before Dec 31:</strong> Pilot Gemini 4 Live Translate across recurring overseas supplier/client calls (with headset tests and confidentiality rules), and evaluate Microsoft 365 Copilot Business usage ahead of year-end promotional cutoffs.</li>
+          <ol class="text-xs text-slatecut-deep/90 space-y-2 list-decimal list-inside leading-relaxed">
+            <li><strong>Measure the True Cost of AI:</strong> Tally seat fees, overage allowances (Canva, Klaviyo, Zendesk resolution fees), employee editing hours (68% edit outputs), and API maintenance—not just headline subscription prices.</li>
+            <li><strong>Establish Least-Privilege Boundaries for SaaS Agents:</strong> Start with HubSpot retrieval, Zendesk summaries, or drafting on Muse Ember 1.1; require human sign-off before sending invoices, payroll changes, refunds, or external client emails.</li>
+            <li><strong>Review Vendors for Cryptography, Stability &amp; Deprecations:</strong> Audit hosting TLS chains ahead of March 15, 2027 browser ECDSA P-256 restrictions, verify PQC migration timelines, check December 15 Gemini routing changes, and assess vendor financial durability.</li>
+            <li><strong>Run 2-Week Paired Pilots &amp; Protect Junior Upskilling:</strong> Time a workflow manually for two weeks, pilot AI assistance for two weeks comparing net time and errors, and redesign entry-level training so junior staff still build analytical judgment.</li>
           </ol>
         </div>
 
       </div>
 
       <!-- Strategic Call to Action for Impact -->
-      <div class="p-5 rounded-xl bg-charcoal-50 border border-charcoal/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="p-5 rounded-xl bg-bluegray-50 border border-bluegray flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <h4 class="text-sm font-bold text-charcoal font-heading">Turn autonomous workflow activity into governed, auditable business ROI.</h4>
-          <p class="text-xs text-ebony/85">Deploy an AI Insights Dashboard to track agent token spend, compliance checkpoints, hours saved, and error-prevention metrics in real time.</p>
+          <h4 class="text-sm font-bold text-slatecut-deep font-heading">Prove net hours saved, error reduction, and true AI unit economics before expanding 2027 spend.</h4>
+          <p class="text-xs text-slatecut-deep/85">Deploy an AI Insights Dashboard to track human-editing drag, automated-resolution overages, and real adoption ROI across teams.</p>
         </div>
-        <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-charcoal hover:bg-charcoal-dark text-white text-xs font-semibold whitespace-nowrap shadow transition">
+        <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-slatecut-dark hover:bg-slatecut-deep text-cream text-xs font-semibold whitespace-nowrap shadow transition">
           Build an AI Insights Dashboard &rarr;
         </a>
       </div>
@@ -744,20 +744,20 @@
       <div class="bg-white rounded-xl border border-taupe-light p-6 shadow-sm">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
           <div>
-            <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-cornflower text-white">
-              EXECUTIVE SECURITY &amp; GOVERNANCE TOOL
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-slatecut-mid text-white">
+              2027 READINESS &amp; COST DIAGNOSTIC
             </span>
-            <h3 class="text-xl font-bold text-charcoal font-heading mt-1">
-              Post-Quantum Vendor Exposure &amp; Autonomous Agent Governance Auditor
+            <h3 class="text-xl font-bold text-slatecut-deep font-heading mt-1">
+              SMB Agent Configuration, True Cost &amp; Cryptographic Readiness Auditor
             </h3>
           </div>
-          <span class="text-xs text-charcoal font-semibold bg-taupe-50 px-3 py-1 rounded border border-taupe-light">
-            Benchmarks: NSA PP-26-4956, EU Reg. 2026/1744 &amp; Hatz AI
+          <span class="text-xs text-slatecut-dark font-semibold bg-taupe-50 px-3 py-1 rounded border border-taupe-light">
+            Benchmarks: Salesforce SMB (3,100), EU PLD &amp; March 2027 TLS
           </span>
         </div>
         
-        <p class="text-sm text-ebony leading-relaxed mb-6">
-          Evaluate your organization's exposure across the defining risks of November 28 – December 4: "harvest now, decrypt later" vendor lock-in ahead of 2027 PQC gates, autonomous agent governance gaps, and December 2 EU Article 50 / SynthID content-marking compliance.
+        <p class="text-sm text-slatecut-deep/90 leading-relaxed mb-6">
+          Assess your organization against the four operational tests of December 5–11: true labor-adjusted AI cost (accounting for the 68% edit rate), least-privilege boundaries on connected SaaS apps, internal configuration readiness (addressing the 54% SMB skill gap), and cryptographic/TLS upgrade exposure.
         </p>
 
         <!-- Calculator Grid -->
@@ -765,90 +765,90 @@
           
           <!-- Inputs Column (7 cols) -->
           <div class="lg:col-span-7 space-y-4 bg-taupe-50/60 p-5 rounded-xl border border-taupe-light">
-            <h4 class="text-sm font-bold text-charcoal font-heading uppercase tracking-wider mb-2">
-              Cryptographic &amp; Agent Operations Profile
+            <h4 class="text-sm font-bold text-slatecut-deep font-heading uppercase tracking-wider mb-2">
+              Organizational Operations &amp; Security Profile
             </h4>
 
             <div>
-              <div class="flex justify-between text-xs font-medium text-ebony mb-1">
-                <label for="vendorCountInput">Critical SaaS, VPN &amp; Payment Vendor Dependencies:</label>
-                <span id="vendorCountDisplay" class="font-bold text-charcoal font-mono">12 Vendors</span>
+              <div class="flex justify-between text-xs font-medium text-slatecut-deep mb-1">
+                <label for="connectedAppsInput">Sensitive SaaS Systems Linked to AI (CRM, Payroll, Accounting, Support):</label>
+                <span id="connectedAppsDisplay" class="font-bold text-slatecut-dark font-mono">4 Systems</span>
               </div>
-              <input type="range" id="vendorCountInput" min="2" max="50" value="12" step="1" class="w-full h-2 bg-taupe-light rounded cursor-pointer" oninput="updateAuditor()">
+              <input type="range" id="connectedAppsInput" min="0" max="12" value="4" step="1" class="w-full h-2 bg-taupe-light rounded cursor-pointer" oninput="updateAuditor()">
             </div>
 
             <div>
-              <div class="flex justify-between text-xs font-medium text-ebony mb-1">
-                <label for="pqcStatusSelect">Vendor PQC &amp; Legacy Firmware Migration Posture:</label>
-                <span id="pqcStatusBadge" class="text-[11px] font-semibold text-cornflower-dark">Partial Roadmap</span>
+              <div class="flex justify-between text-xs font-medium text-slatecut-deep mb-1">
+                <label for="agentSkillSelect">Internal Agent Setup &amp; Permission Governance:</label>
+                <span id="agentSkillBadge" class="text-[11px] font-semibold text-slatecut-mid">54% Industry Gap</span>
               </div>
-              <select id="pqcStatusSelect" class="w-full text-xs p-2 rounded-lg border border-taupe bg-white text-ebony focus:ring-2 focus:ring-cornflower focus:outline-none" onchange="updateAuditor()">
-                <option value="2027">NIST PQC Verified / Cloudflare 2027-Aligned Roadmaps Logged</option>
-                <option value="partial" selected>Mixed Cloud Vendors; Aging On-Prem VPN / Firmware Unaudited</option>
-                <option value="none">No Vendor PQC Inventory + Long-Lived Contracts / Regulated IP</option>
+              <select id="agentSkillSelect" class="w-full text-xs p-2 rounded-lg border border-taupe bg-white text-slatecut-deep focus:ring-2 focus:ring-bluegray focus:outline-none" onchange="updateAuditor()">
+                <option value="governed">Trained Internal Owners + Read-Only Defaults + Human Payment Sign-Off</option>
+                <option value="partial" selected>Ad-Hoc Setup; Team Edits Outputs Manually; Partial Write Permissions</option>
+                <option value="unconfigured">No Internal Configuration Expertise + Broad Write/Auto-Send Access</option>
               </select>
             </div>
 
             <div>
-              <div class="flex justify-between text-xs font-medium text-ebony mb-1">
-                <label for="autonomyShareInput">Share of AI Workflows Running Autonomously (Hatz SMB Avg ~50%):</label>
-                <span id="autonomyShareDisplay" class="font-bold text-cornflower-dark font-mono">50% Autonomous</span>
+              <div class="flex justify-between text-xs font-medium text-slatecut-deep mb-1">
+                <label for="editRateInput">Outputs Requiring Manual Human Editing (Salesforce SMB Avg 68%):</label>
+                <span id="editRateDisplay" class="font-bold text-slatecut-mid font-mono">68% Edited</span>
               </div>
-              <input type="range" id="autonomyShareInput" min="0" max="100" value="50" step="5" class="w-full h-2 bg-taupe-light rounded cursor-pointer" oninput="updateAuditor()">
+              <input type="range" id="editRateInput" min="0" max="100" value="68" step="2" class="w-full h-2 bg-taupe-light rounded cursor-pointer" oninput="updateAuditor()">
             </div>
 
             <div>
-              <div class="flex justify-between text-xs font-medium text-ebony mb-1">
-                <label for="governanceGateSelect">Agent Spend Cap, Approval &amp; EU Art. 50 Marking Posture:</label>
-                <span id="governanceGateBadge" class="text-[11px] font-semibold text-charcoal">Basic Caps Only</span>
+              <div class="flex justify-between text-xs font-medium text-slatecut-deep mb-1">
+                <label for="cryptoPostureSelect">TLS / Cryptography &amp; Vendor Patch Posture:</label>
+                <span id="cryptoPostureBadge" class="text-[11px] font-semibold text-slatecut-dark">Audit Pending</span>
               </div>
-              <select id="governanceGateSelect" class="w-full text-xs p-2 rounded-lg border border-taupe bg-white text-ebony focus:ring-2 focus:ring-cornflower focus:outline-none" onchange="updateAuditor()">
-                <option value="governed">Policy Checks + Hard Spend Caps + Machine-Readable / SynthID Marking</option>
-                <option value="partial" selected>Manual Cost Review Only; No Automated Action Gates or EU Audit</option>
-                <option value="open">Unrestricted Agent Permissions, Uncapped API Tokens &amp; Unlabeled EU Media</option>
+              <select id="cryptoPostureSelect" class="w-full text-xs p-2 rounded-lg border border-taupe bg-white text-slatecut-deep focus:ring-2 focus:ring-bluegray focus:outline-none" onchange="updateAuditor()">
+                <option value="ready">PQC Vendor Roadmaps Logged + ECDSA P-256 Audited + Dec 15 APIs Updated</option>
+                <option value="pending" selected>Standard Hosting Only; Unaudited CA Keys &amp; Vendor Migration Dates</option>
+                <option value="exposed">Legacy Certs/APIs + EU Software Exposure Without Patch SLA</option>
               </select>
             </div>
 
             <div class="pt-2 border-t border-taupe-light flex items-center justify-between text-xs">
-              <span class="text-charcoal font-medium">Statutory &amp; Security Horizon:</span>
-              <span class="font-semibold text-cornflower-dark">EU Dec 2 Active &bull; CNSA 2.0 / Cloudflare 2027</span>
+              <span class="text-slatecut-deep font-medium">Critical Milestones:</span>
+              <span class="font-semibold text-slatecut-mid">Dec 15 Routing &bull; Mar 15, 2027 CA &bull; H1 2027 PQC</span>
             </div>
           </div>
 
           <!-- Results Column (5 cols) -->
           <div class="lg:col-span-5 bg-white p-5 rounded-xl border border-taupe-light flex flex-col justify-between shadow-sm">
             <div>
-              <h4 class="text-sm font-bold text-charcoal font-heading uppercase tracking-wider mb-3">
-                Readiness &amp; Exposure Summary
+              <h4 class="text-sm font-bold text-slatecut-deep font-heading uppercase tracking-wider mb-3">
+                2027 Readiness Diagnostic
               </h4>
 
               <div class="space-y-3 text-xs">
                 
                 <div class="flex justify-between items-center py-1.5 border-b border-taupe-light">
-                  <span class="text-ebony/85">Vendors Needing PQC Renewal Clauses:</span>
-                  <span id="calcVendorsDue" class="font-bold text-charcoal font-mono text-sm">8 Vendors</span>
+                  <span class="text-slatecut-deep/85">SaaS Credential Blast Radius:</span>
+                  <span id="calcBlastRadius" class="font-bold font-mono px-2 py-0.5 rounded text-[11px] bg-yellow-100 text-yellow-800">Elevated (4 Apps)</span>
                 </div>
 
                 <div class="flex justify-between items-center py-1.5 border-b border-taupe-light">
-                  <span class="text-ebony/85">"Harvest Now, Decrypt Later" Risk:</span>
-                  <span id="calcPqcRisk" class="font-bold font-mono px-2 py-0.5 rounded text-[11px] bg-yellow-100 text-yellow-800">Moderate Exposure</span>
+                  <span class="text-slatecut-deep/85">True Cost / Human Review Drag:</span>
+                  <span id="calcReviewDrag" class="font-bold text-slatecut-deep font-mono">High Editing Overhead</span>
                 </div>
 
                 <div class="flex justify-between items-center py-1.5 border-b border-taupe-light">
-                  <span class="text-ebony/85">EU Art. 50 / Agent Oversight Status:</span>
-                  <span id="calcGovStatus" class="font-bold text-cornflower-dark font-mono">Gap Detected</span>
+                  <span class="text-slatecut-deep/85">TLS &amp; EU Patch Exposure:</span>
+                  <span id="calcCryptoStatus" class="font-bold text-slatecut-mid font-mono">Audit Required</span>
                 </div>
 
                 <div class="flex justify-between items-center py-1.5 border-b border-taupe-light">
-                  <span class="text-ebony/85">Recommended Priority Control:</span>
-                  <span id="calcPriorityControl" class="font-bold text-charcoal font-mono">Spend Caps + Human Gate</span>
+                  <span class="text-slatecut-deep/85">Recommended Pilot Rule:</span>
+                  <span id="calcPilotRule" class="font-bold text-slatecut-dark font-mono">2-Week Baseline Test</span>
                 </div>
 
-                <div class="mt-4 p-3 bg-charcoal-50 rounded-lg border border-charcoal/20">
-                  <div class="text-[11px] font-bold uppercase text-charcoal">Overall Governance Readiness Score:</div>
-                  <div id="calcReadinessScore" class="text-2xl font-extrabold text-charcoal font-mono mt-0.5">58 / 100</div>
-                  <div class="text-[11px] text-ebony/85 mt-1 leading-relaxed" id="calcAdvisoryNote">
-                    Prioritize logging NIST PQC timelines across your cloud/VPN vendors and enforce human approval before autonomous workflows execute financial or customer-facing actions.
+                <div class="mt-4 p-3 bg-bluegray-50 rounded-lg border border-bluegray">
+                  <div class="text-[11px] font-bold uppercase text-slatecut-deep">2027 Organizational Readiness Score:</div>
+                  <div id="calcReadinessScore" class="text-2xl font-extrabold text-slatecut-deep font-mono mt-0.5">54 / 100</div>
+                  <div class="text-[11px] text-slatecut-deep/85 mt-1 leading-relaxed" id="calcAdvisoryNote">
+                    Lock write/payment permissions on connected SaaS tools, run a 2-week manual vs. AI-assisted cost test, and verify vendor TLS/PQC roadmaps before expanding budget.
                   </div>
                 </div>
 
@@ -856,8 +856,8 @@
             </div>
 
             <div class="mt-4 pt-3 border-t border-taupe-light">
-              <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-4 py-2 rounded-lg bg-charcoal hover:bg-charcoal-dark text-white text-xs font-semibold shadow transition">
-                Schedule a PQC &amp; Governance Readiness Sprint &rarr;
+              <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-4 py-2 rounded-lg bg-slatecut-dark hover:bg-slatecut-deep text-cream text-xs font-semibold shadow transition">
+                Close Your 2027 Readiness Gap &rarr;
               </a>
             </div>
 
@@ -875,17 +875,17 @@
       <!-- Fractional Practice Intro -->
       <div class="bg-white rounded-xl border border-taupe-light p-6 shadow-sm">
         <div class="max-w-3xl">
-          <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-charcoal text-white">
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-bold bg-slatecut-dark text-cream">
             CONSULTING PRACTICE
           </span>
-          <h3 class="text-2xl font-bold text-charcoal font-heading mt-2">
+          <h3 class="text-2xl font-bold text-slatecut-deep font-heading mt-2">
             Nicole Dickens &bull; Fractional AI &amp; Analytics Strategy Consulting
           </h3>
-          <p class="text-sm text-cornflower-dark font-semibold mt-1">
+          <p class="text-sm text-slatecut-mid font-semibold mt-1">
             Helping SMBs explore AI without a full-time hire — strategy, structure, and sanity included.
           </p>
-          <p class="text-sm text-ebony leading-relaxed mt-3">
-            With 10+ years in strategy, analytics, and AI—plus Google's Generative AI Leader certification—I help small and midsize leaders turn fast-moving AI developments into governed operational value, aligning vendor PQC roadmaps, EU and U.S. compliance gates, and controllable agent spend with measurable business ROI.
+          <p class="text-sm text-slatecut-deep/90 leading-relaxed mt-3">
+            With 10+ years in strategy, analytics, and AI—plus Google's Generative AI Leader certification—I help small and midsize leaders close the 54% AI agent configuration gap, measure true total cost per verified task, govern connected SaaS permissions, and prepare cryptographic and vendor roadmaps for 2027.
           </p>
         </div>
 
@@ -893,89 +893,89 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-6">
           
           <!-- Offering 1: AI Opportunity Sprint -->
-          <div class="p-5 rounded-xl border border-taupe-light bg-taupe-50/40 hover:border-cornflower transition flex flex-col justify-between">
+          <div class="p-5 rounded-xl border border-taupe-light bg-taupe-50/50 hover:border-bluegray-dark transition flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-2">
-                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-charcoal text-white">OFFERING 1</span>
-                <span class="text-xs font-semibold text-cornflower-dark">Focused Discovery</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-slatecut-dark text-cream">OFFERING 1</span>
+                <span class="text-xs font-semibold text-slatecut-mid">Focused Discovery</span>
               </div>
-              <h4 class="text-lg font-bold text-charcoal font-heading mb-2">AI Opportunity Sprint</h4>
-              <p class="text-xs text-ebony/85 leading-relaxed mb-3">
-                Pinpoint <strong>3–5 high-ROI use cases</strong> and map a clear adoption roadmap grounded in realistic unit economics, low-latency pilots, and vendor security verification.
+              <h4 class="text-lg font-bold text-slatecut-deep font-heading mb-2">AI Opportunity Sprint</h4>
+              <p class="text-xs text-slatecut-deep/85 leading-relaxed mb-3">
+                Pinpoint <strong>3–5 high-ROI use cases</strong> and map a practical adoption roadmap built around 2-week paired pilots, true cost-per-outcome math, and least-privilege workflows.
               </p>
-              <ul class="text-xs text-ebony/80 space-y-1 mb-4 list-disc list-inside">
+              <ul class="text-xs text-slatecut-deep/80 space-y-1 mb-4 list-disc list-inside">
                 <li>Kickoff workshop + AI Readiness Scorecard</li>
                 <li>Top 3–5 AI use cases with grounded ROI estimates</li>
                 <li>Actionable next-step roadmap with agent guardrails</li>
               </ul>
             </div>
-            <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-cornflower-dark hover:underline pt-2 border-t border-taupe-light">
+            <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-slatecut-dark hover:underline pt-2 border-t border-taupe-light">
               Inquire about an AI Opportunity Sprint &rarr;
             </a>
           </div>
 
           <!-- Offering 2: AI Insights Dashboard -->
-          <div class="p-5 rounded-xl border border-taupe-light bg-taupe-50/40 hover:border-cornflower transition flex flex-col justify-between">
+          <div class="p-5 rounded-xl border border-taupe-light bg-taupe-50/50 hover:border-bluegray-dark transition flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-2">
-                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-cornflower text-white">OFFERING 2</span>
-                <span class="text-xs font-semibold text-cornflower-dark">ROI Proof Mechanism</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-slatecut-mid text-white">OFFERING 2</span>
+                <span class="text-xs font-semibold text-slatecut-mid">ROI Proof Mechanism</span>
               </div>
-              <h4 class="text-lg font-bold text-charcoal font-heading mb-2">AI Insights Dashboard</h4>
-              <p class="text-xs text-ebony/85 leading-relaxed mb-3">
-                Predictive, ROI-driven decision support. Visualize key KPIs alongside AI-enhanced forecasts, anomaly detection, and adoption ROI across departments.
+              <h4 class="text-lg font-bold text-slatecut-deep font-heading mb-2">AI Insights Dashboard</h4>
+              <p class="text-xs text-slatecut-deep/85 leading-relaxed mb-3">
+                Predictive, ROI-driven decision support. Visualize key KPIs alongside AI-enhanced forecasts, anomaly detection, and net adoption ROI after human editing time.
               </p>
-              <ul class="text-xs text-ebony/80 space-y-1 mb-4 list-disc list-inside">
-                <li>Track hours saved, costs reduced, and errors prevented</li>
-                <li>Monitor session token spend &amp; autonomous workflow gates</li>
+              <ul class="text-xs text-slatecut-deep/80 space-y-1 mb-4 list-disc list-inside">
+                <li>Track net hours saved, overage costs reduced &amp; errors prevented</li>
+                <li>Monitor automated-resolution fees &amp; human edit overhead</li>
                 <li>Data discovery, BI wireframing, and team quick-start guide</li>
               </ul>
             </div>
-            <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-cornflower-dark hover:underline pt-2 border-t border-taupe-light">
+            <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-slatecut-dark hover:underline pt-2 border-t border-taupe-light">
               Deploy an AI Insights Dashboard &rarr;
             </a>
           </div>
 
           <!-- Offering 3: AI Strategy Roadmap -->
-          <div class="p-5 rounded-xl border border-taupe-light bg-taupe-50/40 hover:border-cornflower transition flex flex-col justify-between">
+          <div class="p-5 rounded-xl border border-taupe-light bg-taupe-50/50 hover:border-bluegray-dark transition flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-2">
-                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-ebony text-white">OFFERING 3</span>
-                <span class="text-xs font-semibold text-cornflower-dark">Executive Blueprint</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-slatecut-deep text-cream">OFFERING 3</span>
+                <span class="text-xs font-semibold text-slatecut-mid">Executive Blueprint</span>
               </div>
-              <h4 class="text-lg font-bold text-charcoal font-heading mb-2">AI Strategy Roadmap</h4>
-              <p class="text-xs text-ebony/85 leading-relaxed mb-3">
-                A 10–15 page executive plan that blends ROI analysis, PQC and regulatory governance (EU Art. 50, export controls), and rollout sequencing, plus prototype concepts.
+              <h4 class="text-lg font-bold text-slatecut-deep font-heading mb-2">AI Strategy Roadmap</h4>
+              <p class="text-xs text-slatecut-deep/85 leading-relaxed mb-3">
+                A 10–15 page executive plan blending ROI analysis, cryptographic/TLS and software-liability governance, junior upskilling design, and rollout sequencing, plus prototype concepts.
               </p>
-              <ul class="text-xs text-ebony/80 space-y-1 mb-4 list-disc list-inside">
-                <li>Stakeholder interviews across technical &amp; operational teams</li>
-                <li>10–15 page roadmap covering ROI, governance &amp; rollout</li>
+              <ul class="text-xs text-slatecut-deep/80 space-y-1 mb-4 list-disc list-inside">
+                <li>Stakeholder interviews across operational &amp; IT teams</li>
+                <li>10–15 page roadmap covering ROI, security &amp; rollout gates</li>
                 <li>Prototype concepts + board-ready executive briefing deck</li>
               </ul>
             </div>
-            <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-cornflower-dark hover:underline pt-2 border-t border-taupe-light">
+            <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-slatecut-dark hover:underline pt-2 border-t border-taupe-light">
               Commission an AI Strategy Roadmap &rarr;
             </a>
           </div>
 
           <!-- Offering 4: Fractional AI Leadership -->
-          <div class="p-5 rounded-xl border border-taupe-light bg-taupe-50/40 hover:border-cornflower transition flex flex-col justify-between">
+          <div class="p-5 rounded-xl border border-taupe-light bg-taupe-50/50 hover:border-bluegray-dark transition flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-2">
-                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-charcoal-dark text-white">OFFERING 4</span>
-                <span class="text-xs font-semibold text-cornflower-dark">Part-Time CxO</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-bluegray-dark text-white">OFFERING 4</span>
+                <span class="text-xs font-semibold text-slatecut-mid">Part-Time CxO</span>
               </div>
-              <h4 class="text-lg font-bold text-charcoal font-heading mb-2">Fractional AI Leadership</h4>
-              <p class="text-xs text-ebony/85 leading-relaxed mb-3">
+              <h4 class="text-lg font-bold text-slatecut-deep font-heading mb-2">Fractional AI Leadership</h4>
+              <p class="text-xs text-slatecut-deep/85 leading-relaxed mb-3">
                 Ongoing strategy, governance, and vendor coordination—serving as your part-time Chief AI Officer without the overhead of a full-time executive hire.
               </p>
-              <ul class="text-xs text-ebony/80 space-y-1 mb-4 list-disc list-inside">
-                <li>Ongoing AI &amp; analytics strategy aligned to business goals</li>
-                <li>PQC vendor reviews, EU/copyright compliance &amp; spend governance</li>
-                <li>Unbiased vendor evaluation and internal AI Champion coaching</li>
+              <ul class="text-xs text-slatecut-deep/80 space-y-1 mb-4 list-disc list-inside">
+                <li>Ongoing AI &amp; analytics strategy aligned to 2027 budgets</li>
+                <li>Vendor stability vetting, PQC readiness &amp; SaaS permission oversight</li>
+                <li>Unbiased model evaluation and internal AI Champion coaching</li>
               </ul>
             </div>
-            <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-cornflower-dark hover:underline pt-2 border-t border-taupe-light">
+            <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-slatecut-dark hover:underline pt-2 border-t border-taupe-light">
               Explore Fractional AI Leadership &rarr;
             </a>
           </div>
@@ -985,24 +985,24 @@
       </div>
 
       <!-- The Framework Advantage -->
-      <div class="bg-gradient-to-r from-charcoal-50 via-white to-cornflower-50 p-6 rounded-xl border border-taupe-light">
-        <h4 class="text-base font-bold text-charcoal font-heading mb-2">The Dual Top-Down + Bottom-Up Framework Advantage</h4>
-        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs text-ebony mt-3">
+      <div class="bg-gradient-to-r from-cream via-white to-bluegray-50 p-6 rounded-xl border border-taupe-light">
+        <h4 class="text-base font-bold text-slatecut-deep font-heading mb-2">The Dual Top-Down + Bottom-Up Framework Advantage</h4>
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs text-slatecut-deep mt-3">
           <div class="p-3 bg-white rounded border border-taupe-light">
-            <span class="font-bold text-charcoal block mb-1">1. Leadership Visioning</span>
-            Top-down alignment tying AI initiatives directly to business goals and board-level risk oversight.
+            <span class="font-bold text-slatecut-dark block mb-1">1. Leadership Visioning</span>
+            Top-down alignment tying AI initiatives to 2027 budgets, vendor resilience, and risk oversight.
           </div>
           <div class="p-3 bg-white rounded border border-taupe-light">
-            <span class="font-bold text-cornflower-dark block mb-1">2. Team Discovery</span>
-            Bottom-up AI Idea Jams surfacing day-to-day bottlenecks and practical employee-driven pilots.
+            <span class="font-bold text-slatecut-mid block mb-1">2. Team Discovery</span>
+            Bottom-up AI Idea Jams surfacing day-to-day workflows suited for bounded 2-week pilots.
           </div>
           <div class="p-3 bg-white rounded border border-taupe-light">
-            <span class="font-bold text-charcoal block mb-1">3. Responsible AI</span>
-            Ethics &amp; safety playbooks, privacy/PQC vendor checks, EU Art. 50 labeling, and human approval gates.
+            <span class="font-bold text-slatecut-dark block mb-1">3. Responsible AI</span>
+            Ethics &amp; safety playbooks, least-privilege SaaS boundaries, TLS/PQC checks, and human sign-off.
           </div>
           <div class="p-3 bg-white rounded border border-taupe-light">
-            <span class="font-bold text-ebony block mb-1">4. Resourcing &amp; Impact</span>
-            Training internal AI champions, cleaning data pipelines, and tracking measurable ROI dashboards.
+            <span class="font-bold text-slatecut-deep block mb-1">4. Resourcing &amp; Impact</span>
+            Coaching internal AI champions, protecting junior talent pipelines, and tracking net ROI dashboards.
           </div>
         </div>
       </div>
@@ -1012,29 +1012,29 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-charcoal-dark text-taupe border-t-4 border-cornflower mt-12 py-8">
+  <footer class="bg-slatecut-deep text-taupe border-t-4 border-bluegray mt-12 py-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
-          <h4 class="text-base font-bold text-white font-heading">AI Weekly Pulse</h4>
-          <p class="text-xs text-taupe-light mt-1">
+          <h4 class="text-base font-bold text-cream font-heading">AI Weekly Pulse</h4>
+          <p class="text-xs text-bluegray-light mt-1">
             Produced weekly by Nicole Dickens, Fractional AI Consultant &bull; Strategic clarity for executive leadership.
           </p>
           <p class="text-[11px] text-taupe mt-0.5">
-            Color Palette: Overcast Santorini - WINTER (Ebony #3C3C3D &bull; Cornflower #5B85A0 &bull; Charcoal #2E3B51 &bull; Taupe #CFCBCE)
+            Color Palette: Steal Cutlery - WINTER (Blue Gray #99B0B0 &bull; Taupe #B5B2B0 &bull; Cream #FCFAF0 &bull; Slate #8A9EA0)
           </p>
         </div>
 
         <div class="flex items-center space-x-4 text-xs">
-          <a href="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/487a7dcf6ab8955853573e5e13f2fa9a94dfa1b8/AI%20Weekly%20Pulse%2004DEC26.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">
-            PDF Edition (04DEC26)
+          <a href="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/17bb7ce885a7c51b4473021bd3c45c9c5eec24e7/AI%20Weekly%20Pulse%2011DEC26.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-cream transition">
+            PDF Edition (11DEC26)
           </a>
           <span class="text-taupe-dark">&bull;</span>
-          <a href="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/487a7dcf6ab8955853573e5e13f2fa9a94dfa1b8/AI_Encryption_Threats_and_Nvidia_Chip_Smuggling.m4a" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">
+          <a href="https://rawcdn.githack.com/nmdickens/The-Week-in-AI/ff4d22d0f966ab3e5b2408f56516355bfea9c1d4/AI_Exposes_Flaws_in_Global_Encryption.m4a" target="_blank" rel="noopener noreferrer" class="hover:text-cream transition">
             Executive Audio
           </a>
           <span class="text-taupe-dark">&bull;</span>
-          <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">
+          <a href="https://www.linkedin.com/in/nicolemdickens/" target="_blank" rel="noopener noreferrer" class="hover:text-cream transition">
             Connect on LinkedIn
           </a>
         </div>
@@ -1053,11 +1053,11 @@
       document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
       document.querySelectorAll('.tab-btn').forEach(btn => {
         btn.classList.remove('active');
-        btn.classList.remove('bg-charcoal', 'text-white');
+        btn.classList.remove('bg-slatecut-dark', 'text-cream');
         if (btn.id === 'tab-auditor') {
-          btn.classList.add('bg-cornflower/10', 'text-charcoal');
+          btn.classList.add('bg-bluegray/20', 'text-slatecut-deep');
         } else {
-          btn.classList.add('bg-white', 'text-ebony');
+          btn.classList.add('bg-white', 'text-slatecut-deep');
         }
       });
 
@@ -1067,7 +1067,7 @@
       if (targetContent) targetContent.classList.remove('hidden');
       if (targetBtn) {
         targetBtn.classList.add('active');
-        targetBtn.classList.remove('bg-white', 'bg-cornflower/10', 'text-ebony', 'text-charcoal');
+        targetBtn.classList.remove('bg-white', 'bg-bluegray/20', 'text-slatecut-deep');
       }
 
       if (tabId === 'investment' && window.investmentChartInstance) {
@@ -1128,12 +1128,12 @@
     function setSpeed(speed, btnEl) {
       briefingAudio.playbackRate = speed;
       document.querySelectorAll('.speed-btn').forEach(btn => {
-        btn.classList.remove('bg-charcoal', 'text-white');
-        btn.classList.add('text-ebony', 'hover:bg-taupe-light');
+        btn.classList.remove('bg-slatecut-dark', 'text-cream');
+        btn.classList.add('text-slatecut-deep', 'hover:bg-taupe-light');
       });
       if (btnEl) {
-        btnEl.classList.remove('text-ebony', 'hover:bg-taupe-light');
-        btnEl.classList.add('bg-charcoal', 'text-white');
+        btnEl.classList.remove('text-slatecut-deep', 'hover:bg-taupe-light');
+        btnEl.classList.add('bg-slatecut-dark', 'text-cream');
       }
     }
 
@@ -1141,35 +1141,35 @@
     const chartDatasets = {
       venture: {
         labels: [
-          'Cognition AI Equity Round (>$3,000M at $78B Val)',
-          'Baseten Series G ($3,000M across $26B/$30B Tranches)',
-          'Cognition AI Sept 2026 Round ($2,000M at $48B Val)',
-          'Cognition AI May 2026 Round ($1,000M at $26B Val)',
-          'Pangram Series A — AI Detection ($50M, a16z-Led)'
+          'AI Cybersecurity VC (8M 2026, 119 Rounds — $2,150M)',
+          'AI Cybersecurity VC (Full-Year 2025 Benchmark — $933M)',
+          'Giga Energy Debt & Equity Financing ($465M)',
+          'ZaiNar Series A2 at $3.5B Valuation ($190M)',
+          'Giga Energy Series B Equity Led by CIV ($155M)'
         ],
-        data: [3000, 3000, 2000, 1000, 50],
-        axisTitle: 'Disclosed Venture / Private Equity Round Size (USD Millions)',
+        data: [2150, 933, 465, 190, 155],
+        axisTitle: 'Venture Rounds & Sector Capital Flows (USD Millions)',
         unitSuffix: 'M USD',
-        colors: ['#2E3B51', '#5B85A0', '#455775', '#CFCBCE', '#3C3C3D'],
-        borders: ['#1f2838', '#466a82', '#2E3B51', '#ada8ac', '#262627']
+        colors: ['#384648', '#B5B2B0', '#8A9EA0', '#99B0B0', '#5a6e70'],
+        borders: ['#273233', '#8a8684', '#5a6e70', '#6d8787', '#384648']
       },
       macro: {
         labels: [
-          'Cognition AI Post-Money Valuation ($78.0B)',
-          'Cursor Acquisition Benchmark ($60.0B Reported)',
-          'OpenAI Annualized Revenue — Nov (~$50.0B)',
-          'Cognition AI Sept Valuation ($48.0B)',
-          'Berkshire Hathaway Alphabet Stake ($37.8B)',
-          'Baseten Series G Upper Tranche ($30.0B)',
-          'Baseten Lower Tranche / Cognition May ($26.0B)',
-          'OpenAI Reported Target Raise (Up to $20.0B)',
-          'Baseten June Valuation ($13.0B)'
+          'Broadcom FY27 AI Revenue Outlook ($125.0B)',
+          'Nvidia Max Gross Guarantee Exposure ($118.0B)',
+          'Nvidia Quarterly Revenue ($115.8B)',
+          'Anthropic–Nscale Conditional Compute ($44.6B)',
+          'CoreWeave Capital Expenditure Plan ($27.0B)',
+          'Broadcom Q4 AI Silicon Revenue ($22.3B)',
+          'CoreWeave Total Debt Load ($14.2B)',
+          'Nscale Monarch Bldg 1 Est. ($10.25B Avg)',
+          'ZaiNar Series A2 Valuation ($3.5B)'
         ],
-        data: [78.0, 60.0, 50.0, 48.0, 37.8, 30.0, 26.0, 20.0, 13.0],
-        axisTitle: 'Private Valuations, Stakes & Target Benchmarks (USD Billions)',
+        data: [125.0, 118.0, 115.8, 44.6, 27.0, 22.3, 14.2, 10.25, 3.5],
+        axisTitle: 'AI Silicon Revenue, Guarantees, Debt & Valuations (USD Billions)',
         unitSuffix: 'B USD',
-        colors: ['#2E3B51', '#5B85A0', '#3C3C3D', '#455775', '#7da1b8', '#466a82', '#CFCBCE', '#575759', '#ada8ac'],
-        borders: ['#1f2838', '#466a82', '#262627', '#2E3B51', '#5B85A0', '#2E3B51', '#ada8ac', '#3C3C3D', '#3C3C3D']
+        colors: ['#384648', '#8A9EA0', '#99B0B0', '#5a6e70', '#B5B2B0', '#6d8787', '#273233', '#8a8684', '#b8c9c9'],
+        borders: ['#273233', '#5a6e70', '#6d8787', '#384648', '#8a8684', '#384648', '#273233', '#5a6e70', '#6d8787']
       }
     };
 
@@ -1216,7 +1216,7 @@
                 text: cfg.axisTitle,
                 font: { family: 'Raleway', size: 12, weight: 'bold' }
               },
-              grid: { color: '#e3e0e2' }
+              grid: { color: '#d6d4d2' }
             },
             y: {
               ticks: {
@@ -1233,11 +1233,11 @@
       const btnVenture = document.getElementById('chartBtnVenture');
       const btnMacro = document.getElementById('chartBtnMacro');
       if (mode === 'venture') {
-        btnVenture.className = 'px-3 py-1.5 rounded text-xs font-semibold bg-charcoal text-white shadow-sm transition';
-        btnMacro.className = 'px-3 py-1.5 rounded text-xs font-semibold bg-taupe-50 text-ebony border border-taupe-light hover:bg-taupe-100 transition';
+        btnVenture.className = 'px-3 py-1.5 rounded text-xs font-semibold bg-slatecut-dark text-cream shadow-sm transition';
+        btnMacro.className = 'px-3 py-1.5 rounded text-xs font-semibold bg-taupe-50 text-slatecut-deep border border-taupe-light hover:bg-taupe-100 transition';
       } else {
-        btnMacro.className = 'px-3 py-1.5 rounded text-xs font-semibold bg-cornflower text-white shadow-sm transition';
-        btnVenture.className = 'px-3 py-1.5 rounded text-xs font-semibold bg-taupe-50 text-ebony border border-taupe-light hover:bg-taupe-100 transition';
+        btnMacro.className = 'px-3 py-1.5 rounded text-xs font-semibold bg-slatecut-mid text-white shadow-sm transition';
+        btnVenture.className = 'px-3 py-1.5 rounded text-xs font-semibold bg-taupe-50 text-slatecut-deep border border-taupe-light hover:bg-taupe-100 transition';
       }
       renderInvestmentChart(mode);
     }
@@ -1247,91 +1247,97 @@
       updateAuditor();
     });
 
-    // Post-Quantum Vendor Exposure & Autonomous Agent Governance Auditor
+    // SMB Agent Configuration, True Cost & Cryptographic Readiness Auditor
     function updateAuditor() {
-      const vendors = parseInt(document.getElementById('vendorCountInput').value) || 12;
-      const pqcPosture = document.getElementById('pqcStatusSelect').value;
-      const autonomyPct = parseInt(document.getElementById('autonomyShareInput').value) || 50;
-      const govGate = document.getElementById('governanceGateSelect').value;
+      const apps = parseInt(document.getElementById('connectedAppsInput').value) || 4;
+      const skillState = document.getElementById('agentSkillSelect').value;
+      const editRate = parseInt(document.getElementById('editRateInput').value) || 68;
+      const cryptoState = document.getElementById('cryptoPostureSelect').value;
 
-      document.getElementById('vendorCountDisplay').textContent = vendors + ' Vendors';
-      document.getElementById('autonomyShareDisplay').textContent = autonomyPct + '% Autonomous';
+      document.getElementById('connectedAppsDisplay').textContent = apps + (apps === 1 ? ' System' : ' Systems');
+      document.getElementById('editRateDisplay').textContent = editRate + '% Edited';
 
-      const pqcBadge = document.getElementById('pqcStatusBadge');
-      const govBadge = document.getElementById('governanceGateBadge');
-      const pqcRiskEl = document.getElementById('calcPqcRisk');
-      const govStatusEl = document.getElementById('calcGovStatus');
-      const priorityEl = document.getElementById('calcPriorityControl');
+      const skillBadge = document.getElementById('agentSkillBadge');
+      const cryptoBadge = document.getElementById('cryptoPostureBadge');
+      const blastEl = document.getElementById('calcBlastRadius');
+      const dragEl = document.getElementById('calcReviewDrag');
+      const cryptoStatusEl = document.getElementById('calcCryptoStatus');
+      const pilotRuleEl = document.getElementById('calcPilotRule');
       const scoreEl = document.getElementById('calcReadinessScore');
       const noteEl = document.getElementById('calcAdvisoryNote');
 
       let score = 100;
-      let vendorsDue = 0;
 
-      if (pqcPosture === '2027') {
-        pqcBadge.textContent = '2027-Aligned';
-        pqcRiskEl.textContent = 'Low / Controlled';
-        pqcRiskEl.className = 'font-bold font-mono px-2 py-0.5 rounded text-[11px] bg-green-100 text-green-800';
-        vendorsDue = Math.max(0, Math.round(vendors * 0.15));
-        score -= 5;
-      } else if (pqcPosture === 'partial') {
-        pqcBadge.textContent = 'Partial Roadmap';
-        pqcRiskEl.textContent = 'Moderate Exposure';
-        pqcRiskEl.className = 'font-bold font-mono px-2 py-0.5 rounded text-[11px] bg-yellow-100 text-yellow-800';
-        vendorsDue = Math.max(1, Math.round(vendors * 0.65));
+      if (skillState === 'governed') {
+        skillBadge.textContent = 'Least-Privilege';
+      } else if (skillState === 'partial') {
+        skillBadge.textContent = '54% Industry Gap';
         score -= 22;
       } else {
-        pqcBadge.textContent = 'Unaudited Stack';
-        pqcRiskEl.textContent = 'High Long-Term Risk';
-        pqcRiskEl.className = 'font-bold font-mono px-2 py-0.5 rounded text-[11px] bg-red-100 text-red-800';
-        vendorsDue = vendors;
-        score -= 40;
+        skillBadge.textContent = 'High Configuration Risk';
+        score -= 38;
       }
 
-      document.getElementById('calcVendorsDue').textContent = vendorsDue + ' Vendors';
-
-      if (govGate === 'governed') {
-        govBadge.textContent = 'Policy + Caps Live';
-        govStatusEl.textContent = 'Compliant & Capped';
-      } else if (govGate === 'partial') {
-        govBadge.textContent = 'Basic Caps Only';
-        govStatusEl.textContent = 'Gap Detected';
-        score -= 20;
-      } else {
-        govBadge.textContent = 'Ungoverned Exposure';
-        govStatusEl.textContent = 'Critical Non-Compliance';
-        score -= 40;
-      }
-
-      if (autonomyPct >= 50 && govGate !== 'governed') {
+      if (apps >= 5 && skillState !== 'governed') {
+        blastEl.textContent = 'High (' + apps + ' Apps)';
+        blastEl.className = 'font-bold font-mono px-2 py-0.5 rounded text-[11px] bg-red-100 text-red-800';
         score -= 10;
+      } else if (apps >= 2 && skillState !== 'governed') {
+        blastEl.textContent = 'Elevated (' + apps + ' Apps)';
+        blastEl.className = 'font-bold font-mono px-2 py-0.5 rounded text-[11px] bg-yellow-100 text-yellow-800';
+      } else {
+        blastEl.textContent = 'Bounded (' + apps + ' Apps)';
+        blastEl.className = 'font-bold font-mono px-2 py-0.5 rounded text-[11px] bg-green-100 text-green-800';
       }
 
-      score = Math.max(10, Math.min(98, score));
+      if (editRate >= 60) {
+        dragEl.textContent = 'High Editing Overhead (' + editRate + '%)';
+        score -= 12;
+      } else if (editRate >= 30) {
+        dragEl.textContent = 'Moderate Editing (' + editRate + '%)';
+        score -= 6;
+      } else {
+        dragEl.textContent = 'Low Rework (' + editRate + '%)';
+      }
+
+      if (cryptoState === 'ready') {
+        cryptoBadge.textContent = 'TLS & PQC Tracked';
+        cryptoStatusEl.textContent = '2027-Aligned';
+      } else if (cryptoState === 'pending') {
+        cryptoBadge.textContent = 'Audit Pending';
+        cryptoStatusEl.textContent = 'Audit Required';
+        score -= 12;
+      } else {
+        cryptoBadge.textContent = 'High Exposure';
+        cryptoStatusEl.textContent = 'ECDSA / PLD Gap';
+        score -= 28;
+      }
+
+      score = Math.max(12, Math.min(98, score));
       scoreEl.textContent = score + ' / 100';
 
-      if (govGate === 'open') {
-        priorityEl.textContent = 'Immediate Spend & EU Audit';
-        noteEl.textContent = 'CRITICAL: With ' + autonomyPct + '% autonomous tasks and unrestricted permissions, add hard token caps, human sign-off on financial/client actions, and EU Art. 50(2) marking checks immediately.';
-      } else if (pqcPosture === 'none') {
-        priorityEl.textContent = 'PQC Vendor Inventory';
-        noteEl.textContent = 'ACTION NEEDED: Audit all ' + vendorsDue + ' SaaS, VPN, and TLS dependencies for NIST PQC migration schedules ahead of 2027 enterprise procurement reviews.';
+      if (skillState === 'unconfigured') {
+        pilotRuleEl.textContent = 'Restrict to Read-Only';
+        noteEl.textContent = 'URGENT: With broad write access across ' + apps + ' sensitive apps and no internal agent config lead, lock agents to read-only summaries and require human sign-off on all payments and client replies.';
+      } else if (cryptoState === 'exposed') {
+        pilotRuleEl.textContent = 'TLS & API Patch Sprint';
+        noteEl.textContent = 'ACTION NEEDED: Audit hosting TLS chains before March 15, 2027 ECDSA P-256 limits, patch Dec 15 API routing, and verify EU Product Liability patch SLAs.';
       } else if (score < 75) {
-        priorityEl.textContent = 'Spend Caps + Human Gate';
-        noteEl.textContent = 'Prioritize logging NIST PQC timelines across ' + vendorsDue + ' vendors and enforce human approval before autonomous workflows execute financial or customer-facing actions.';
+        pilotRuleEl.textContent = '2-Week Baseline Test';
+        noteEl.textContent = 'Lock write/payment permissions on connected SaaS tools, run a 2-week manual vs. AI-assisted cost test (factoring in your ' + editRate + '% edit rate), and verify vendor TLS/PQC roadmaps.';
       } else {
-        priorityEl.textContent = 'Quarterly PQC & Eval Review';
-        noteEl.textContent = 'STRONG POSTURE: Your PQC vendor tracking, autonomous spend limits, and EU synthetic-media markings position your team ahead of 2027 compliance gates.';
+        pilotRuleEl.textContent = 'Quarterly ROI & PQC Check';
+        noteEl.textContent = 'STRONG POSTURE: Bounded SaaS permissions, measured task economics, and tracked TLS/PQC upgrades put your organization ahead of the 2027 readiness curve.';
       }
     }
 
     // ================= WEEKLY SYNTHESIZED DATA ARRAY BLOCK =================
     window.weeklyData = [
       {
-        date: "2026-12-04",
-        dateRange: "November 28, 2026 – December 4, 2026",
+        date: "2026-12-11",
+        dateRange: "December 5, 2026 – December 11, 2026",
         reportTitle: "AI Weekly Pulse",
-        subtitle: "Cryptographic Urgency, Export-Control Reckoning, and the Pivot to Governed AI Operations",
+        subtitle: "Cryptographic Reckonings, Splitting Capital Markets, and the Agentic Governance Test",
         author: {
           name: "Nicole Dickens",
           role: "Fractional AI Consultant",
@@ -1340,36 +1346,36 @@
           framework: "Dual Top-Down Visioning + Bottom-Up Team Discovery + Responsible AI"
         },
         palette: {
-          name: "Overcast Santorini - WINTER",
-          ebony: "#3C3C3D",
-          cornflower: "#5B85A0",
-          charcoal: "#2E3B51",
-          taupe: "#CFCBCE"
+          name: "Steal Cutlery - WINTER",
+          blueGray: "#99B0B0",
+          taupe: "#B5B2B0",
+          cream: "#FCFAF0",
+          slate: "#8A9EA0"
         },
         assets: {
-          pdfUrl: "https://rawcdn.githack.com/nmdickens/The-Week-in-AI/487a7dcf6ab8955853573e5e13f2fa9a94dfa1b8/AI%20Weekly%20Pulse%2004DEC26.pdf",
-          audioUrl: "https://rawcdn.githack.com/nmdickens/The-Week-in-AI/487a7dcf6ab8955853573e5e13f2fa9a94dfa1b8/AI_Encryption_Threats_and_Nvidia_Chip_Smuggling.m4a",
-          audioTitle: "AI Encryption Threats and Nvidia Chip Smuggling"
+          pdfUrl: "https://rawcdn.githack.com/nmdickens/The-Week-in-AI/17bb7ce885a7c51b4473021bd3c45c9c5eec24e7/AI%20Weekly%20Pulse%2011DEC26.pdf",
+          audioUrl: "https://rawcdn.githack.com/nmdickens/The-Week-in-AI/ff4d22d0f966ab3e5b2408f56516355bfea9c1d4/AI_Exposes_Flaws_in_Global_Encryption.m4a",
+          audioTitle: "AI Exposes Flaws in Global Encryption"
         },
         macroTakeaways: [
-          "On Dec 2, the NSA, CISA, and ONCD warned that frontier AI breakthroughs carry implications for existing cryptography, prompting 8 major tech firms to back faster NIST PQC rollout and Cloudflare to move its full migration target from 2029 to 2027.",
-          "Nvidia CEO Jensen Huang faced a 12-hour closed House interview (Dec 1) and a ~3-hour Senate Banking hearing (Dec 3) over semiconductor smuggling to China and ties to Megaspeed, exposing conflicting internal export-compliance accounts with General Counsel Tim Teter.",
-          "The EU AI Act Digital Omnibus (Regulation (EU) 2026/1744) activated Dec 2 enforcement: ending the Article 111(4) grace period for Article 50(2) machine-readable marking and activating two Article 5 prohibitions backed by fines up to EUR 7.5M or 1% global turnover.",
-          "The U.S. Third Circuit denied rehearing in Thomson Reuters v. Ross Intelligence (Dec 2), keeping intact its rejection of fair use for training a non-generative legal search AI on copyrighted Westlaw headnotes.",
-          "AWS re:Invent debuted the 1.1T-param open-weight Ergo model, Trainium3SR (up to 2,200 tok/s limited preview), Greenlight policy checks, Bedrock Smart Routing, AgentCore Cost Visibility, and on-prem AI Factories; Google launched 0.39s Gemini 4 Live/Translate and MedGemma 2 GA.",
-          "Cognition AI ($78B val) and Baseten ($26B/$30B tranches) raised $3B equity rounds each while OpenAI faced investor resistance on a $20B raise at $1.25T (~$50B Nov ARR) and U.S. employers announced 75,321 job cuts in Nov (+71% MoM; 28% citing AI) alongside 181K initial claims."
+          "On Dec 5, OpenAI and Anthropic jointly disclosed that unreleased frontier models independently found mathematical weaknesses in widely deployed internet cryptography; both moved internal migration targets to H1 2027 while noting NIST post-quantum standards remain unaffected.",
+          "With the Federal Reserve lifting rates to 4.00%–4.25% on Dec 9, capital markets split: Broadcom surged on $22.3B in Q4 AI chip sales (+245% YoY; FY27 forecast $125B), while Nvidia (-5.5%) disclosed $118B gross guarantees and Nscale paused its 8GW West Virginia Monarch campus despite $44.6B in conditional Anthropic contracts.",
+          "OpenAI released GPT-6.3 Astra (Dec 11) with native audio-video, 24+ hour Persistent Mode, and 67.3% on Terminal-Bench 4.1 at $4.40/task (-91.2% vs Claude Fable 5.2's $49.98), three days after Meta cut Muse Ember 1.1 API pricing 30% to $0.07/$0.35 and added 7 SMB SaaS connectors.",
+          "Salesforce's Dec 8 survey of 3,100 SMB leaders revealed 90% AI adoption, 50% agent usage, and 89% rising 2027 budgets—yet 54% (and 53% of current agent users) lack internal expertise to configure AI agents and 68% routinely edit outputs.",
+          "Europe's revised Product Liability Directive (2024/2853) hit its Dec 9 transposition deadline imposing strict no-fault liability for defective AI/cloud software, while 42 prominent cryptographers warned against blanket AI research bans and BAAJA barred shifting data-center power costs onto retail ratepayers.",
+          "OECD 2026 surveys found 71% of AI adopters expect no 12-month headcount change (19% growth, 9% cuts), yet among firms cutting jobs 47% disproportionately hit early-career staff versus 9% experienced workers."
         ],
         ventureDeals: [
-          { company: "Cognition AI (Devin)", amountMillions: 3000, round: "Equity Round (>$3B at $78B Val)", focus: "Software engineering & security agents (~55.7x >$1.4B reported ARR; >$6B raised in 2026)" },
-          { company: "Baseten", amountMillions: 3000, round: "Series G ($26B & $30B Tranches)", focus: "Low-latency inference platform (~2.3x June $13B valuation; >$5B cumulative)" },
-          { company: "Cognition AI (Sept 2026)", amountMillions: 2000, round: "Prior Equity ($48B Val)", focus: "Earlier 2026 financing milestone prior to December round" },
-          { company: "Cognition AI (May 2026)", amountMillions: 1000, round: "Prior Equity ($26B Val)", focus: "Initial 2026 scale-up financing" },
-          { company: "Pangram", amountMillions: 50, round: "Series A (a16z-Led)", focus: "AI text, image & video detection aligned to EU Article 50 compliance" }
+          { company: "AI Cybersecurity VC (8M 2026)", amountMillions: 2150, round: "119 Rounds (Dealroom)", focus: "More than double full-year 2025 ($933M) amid cryptographic and agentic risk" },
+          { company: "AI Cybersecurity VC (FY 2025)", amountMillions: 933, round: "Full-Year Baseline", focus: "Prior-year AI security sector benchmark" },
+          { company: "Giga Energy (Total Financing)", amountMillions: 465, round: "Debt & Equity Package", focus: "Factory-built modular data centers across 14 U.S. powered land sites (>7 GW pipeline)" },
+          { company: "ZaiNar", amountMillions: 190, round: "Series A2 ($3.5B Valuation)", focus: "Spatial-sensing and deterministic physical-AI positioning platform" },
+          { company: "Giga Energy (Series B Equity)", amountMillions: 155, round: "Series B Led by CIV", focus: "Equity tranche within Giga Energy's $465M modular-power raise" }
         ],
         services: [
           { name: "AI Opportunity Sprint", description: "Pinpoint 3–5 high-ROI use cases and map a clear adoption roadmap." },
-          { name: "AI Insights Dashboard", description: "Predictive, ROI-driven decision support tracking forecasts, anomaly detection, token spend, hours saved, and errors prevented." },
-          { name: "AI Strategy Roadmap", description: "10–15 page executive plan blending ROI analysis, PQC/EU/export governance, and rollout sequencing." },
+          { name: "AI Insights Dashboard", description: "Predictive, ROI-driven decision support tracking net hours saved, overage costs, editing drag, and errors prevented." },
+          { name: "AI Strategy Roadmap", description: "10–15 page executive plan blending ROI analysis, cryptographic/EU liability governance, and rollout sequencing." },
           { name: "Fractional AI Leadership", description: "Ongoing strategy, governance, and vendor coordination (part-time CxO without full-time hire)." }
         ]
       }
